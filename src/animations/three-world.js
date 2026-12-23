@@ -266,7 +266,7 @@ export function initThreeWorld() {
     ['EP 01', 'MINDSET', THEME.electricLime],
     ['EP 01', 'THINK', THEME.electricPurple],
     ['EP 02', 'TOOLBOX', THEME.electricLime],
-    ['EP 02', 'C# · REACT', THEME.electricPurple],
+    ['EP 02', 'NODE · REACT', THEME.electricPurple],
     ['EP 03', 'JOURNEY', THEME.electricLime],
     ['EP 03', 'TRAINING', THEME.electricPurple],
     ['EP 04', 'PROJECTS', THEME.electricLime],

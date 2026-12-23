@@ -1,7 +1,7 @@
 // English & Arabic UI dictionary for Ahmed Shetaya's portfolio
 export const I18N = {
   en: {
-    metaTitle: 'Ahmed Shetaya · Full-Stack Developer | ASP.NET Core & React.js',
+    metaTitle: 'Ahmed Shetaya · Full-Stack Developer | Node.js & React.js',
     navLabel: 'Portfolio Episodes',
     nav: {
       ep1: '01 · Mindset',
@@ -32,10 +32,10 @@ export const I18N = {
       slogan: 'FROM CODE TO PRODUCT.',
       rolePrefix: 'DEV MATRIX:',
       roles: [
-        'ASP.NET Core Developer',
+        'Node.js Developer',
         'React Developer',
-        'C# Engineer',
-        'SQL Server Developer',
+        'Express.js Developer',
+        'MongoDB Developer',
         'Front-End Builder',
         'REST API Designer',
         'Problem Solver',
@@ -51,7 +51,7 @@ export const I18N = {
       cta: 'EXPLORE MY CODE',
       scrollCue: 'SCROLL TO ENTER THE DEV UNIVERSE',
       ticker:
-        'FROM CODE TO PRODUCT ✦ FULL-STACK DEVELOPER ✦ ASP.NET CORE ✦ REACT.JS ✦ C# ✦ TYPESCRIPT ✦ SQL SERVER ✦ REST APIS ✦ CLEAN CODE ✦ ',
+        'FROM CODE TO PRODUCT ✦ FULL-STACK DEVELOPER ✦ NODE.JS ✦ EXPRESS.JS ✦ REACT.JS ✦ TYPESCRIPT ✦ MONGODB ✦ REST APIS ✦ CLEAN CODE ✦ ',
     },
     fly: {
       ep1: { tag: 'EPISODE 01', title: 'MINDSET', sub: 'The Developer Mind' },
@@ -69,14 +69,14 @@ export const I18N = {
       title: 'The Developer Mind',
       bubbleTag: 'DEV PHILOSOPHY',
       summary:
-        'Computer Science and AI student and Full-Stack Developer in training, with hands-on experience across 10+ technologies including C#, ASP.NET Core, React.js, JavaScript, TypeScript and SQL Server. 200+ hours of project-based training in OOP, database design and RESTful APIs.',
+        'Computer Science and AI student and Full-Stack Developer in training, with hands-on experience across 10+ technologies including Node.js, Express.js, React.js, JavaScript, TypeScript and MongoDB. 200+ hours of project-based training in OOP, database design and RESTful APIs.',
       philosophy:
         'Good software starts with clean fundamentals. Model the data, design the API, then make the interface feel effortless. Clean, maintainable code beats clever code every time.',
       keywords: [
         { word: 'THINK', note: 'Problem solving, data structures & algorithms' },
         { word: 'BUILD', note: 'HTML, CSS, JavaScript, TypeScript & React' },
-        { word: 'CONNECT', note: 'ASP.NET Core, Node.js & RESTful APIs' },
-        { word: 'STORE', note: 'SQL Server, T-SQL & ADO.NET' },
+        { word: 'CONNECT', note: 'Node.js, Express.js & RESTful APIs' },
+        { word: 'STORE', note: 'MongoDB & Mongoose' },
         { word: 'SHIP', note: 'Git, GitHub, Docker & deployed websites' },
       ],
       diagramCaption: 'SCROLL-LINKED DEV SYSTEM · THINK → BUILD → CONNECT → STORE → SHIP',

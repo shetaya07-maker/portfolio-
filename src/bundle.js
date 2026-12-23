@@ -2,7 +2,7 @@
   // src/data/i18n.js
   var I18N = {
     en: {
-      metaTitle: "Ahmed Shetaya \xB7 Full-Stack Developer | ASP.NET Core & React.js",
+      metaTitle: "Ahmed Shetaya \xB7 Full-Stack Developer | Node.js & React.js",
       navLabel: "Portfolio Episodes",
       nav: {
         ep1: "01 \xB7 Mindset",
@@ -24,7 +24,7 @@
       },
       hero: {
         metaLeft: "DEVELOPER PORTFOLIO",
-        metaCenter: "FRONT-END \xB7 BACK-END \xB7 DATABASE",
+        metaCenter: "FRONT-END \xB7 BACK-END \xB7 MONGODB",
         metaRight: "INTERACTIVE SHOWCASE",
         concept: "ONE MIND. FULL STACK POWER.",
         fullNameFirst: "AHMED",
@@ -33,10 +33,10 @@
         slogan: "FROM CODE TO PRODUCT.",
         rolePrefix: "DEV MATRIX:",
         roles: [
-          "ASP.NET Core Developer",
+          "Node.js Developer",
           "React Developer",
-          "C# Engineer",
-          "SQL Server Developer",
+          "Express.js Developer",
+          "MongoDB Developer",
           "Front-End Builder",
           "REST API Designer",
           "Problem Solver",
@@ -51,7 +51,7 @@
         sfxTag: "COMMIT!",
         cta: "EXPLORE MY CODE",
         scrollCue: "SCROLL TO ENTER THE DEV UNIVERSE",
-        ticker: "FROM CODE TO PRODUCT \u2726 FULL-STACK DEVELOPER \u2726 ASP.NET CORE \u2726 REACT.JS \u2726 C# \u2726 TYPESCRIPT \u2726 SQL SERVER \u2726 REST APIS \u2726 CLEAN CODE \u2726 "
+        ticker: "FROM CODE TO PRODUCT \u2726 FULL-STACK DEVELOPER \u2726 NODE.JS \u2726 EXPRESS.JS \u2726 REACT.JS \u2726 TYPESCRIPT \u2726 MONGODB \u2726 REST APIS \u2726 CLEAN CODE \u2726 "
       },
       fly: {
         ep1: { tag: "EPISODE 01", title: "MINDSET", sub: "The Developer Mind" },
@@ -68,13 +68,13 @@
         enTitle: "THE DEVELOPER MIND",
         title: "The Developer Mind",
         bubbleTag: "DEV PHILOSOPHY",
-        summary: "Computer Science and AI student and Full-Stack Developer in training, with hands-on experience across 10+ technologies including C#, ASP.NET Core, React.js, JavaScript, TypeScript and SQL Server. 200+ hours of project-based training in OOP, database design and RESTful APIs.",
+        summary: "Computer Science and AI student and Full-Stack Developer in training, with hands-on experience across 10+ technologies including Node.js, Express.js, React.js, JavaScript, TypeScript and MongoDB. 200+ hours of project-based training in OOP, database design and RESTful APIs.",
         philosophy: "Good software starts with clean fundamentals. Model the data, design the API, then make the interface feel effortless. Clean, maintainable code beats clever code every time.",
         keywords: [
           { word: "THINK", note: "Problem solving, data structures & algorithms" },
           { word: "BUILD", note: "HTML, CSS, JavaScript, TypeScript & React" },
-          { word: "CONNECT", note: "ASP.NET Core, Node.js & RESTful APIs" },
-          { word: "STORE", note: "SQL Server, T-SQL & ADO.NET" },
+          { word: "CONNECT", note: "Node.js, Express.js & RESTful APIs" },
+          { word: "STORE", note: "MongoDB & Mongoose" },
           { word: "SHIP", note: "Git, GitHub, Docker & deployed websites" }
         ],
         diagramCaption: "SCROLL-LINKED DEV SYSTEM \xB7 THINK \u2192 BUILD \u2192 CONNECT \u2192 STORE \u2192 SHIP"
@@ -200,7 +200,7 @@
     firstName: { en: "AHMED" },
     lastName: { en: "SHETAYA" },
     jobTitle: {
-      en: "Full-Stack Developer | ASP.NET Core & React.js"
+      en: "Full-Stack Developer | Node.js & React.js"
     },
     concept: {
       en: "ONE MIND. FULL STACK POWER."
@@ -521,39 +521,39 @@
     { id: "cv", label: { en: "Download CV" }, value: "Ahmed-Shetaya-CV.pdf", href: "assets/cv/Ahmed-Shetaya-CV.pdf", action: { en: "Download CV" }, download: true }
   ];
   var SKILLS = [
-    { icon: "{ }", en: "Languages", items: ["C++", "C#", "Python", "JavaScript", "TypeScript"] },
-    { icon: "</>", en: "Web Development", items: ["HTML5", "CSS3", "React.js", "Bootstrap", "Responsive Web Design"] },
-    { icon: "API", en: "Backend", items: ["ASP.NET Core", "Node.js", "Express.js", "RESTful APIs"] },
-    { icon: "SQL", en: "Databases", items: ["SQL Server", "T-SQL", "ADO.NET"] },
+    { icon: "{ }", en: "Languages", items: ["JavaScript", "TypeScript", "Python", "Java"] },
+    { icon: "</>", en: "Web Development", items: ["HTML5", "CSS3", "React.js", "TypeScript", "Tailwind CSS", "Responsive Web Design"] },
+    { icon: "API", en: "Backend", items: ["Node.js", "Express.js", "RESTful APIs"] },
+    { icon: "SQL", en: "Databases", items: ["MongoDB", "Mongoose"] },
     { icon: "O(n)", en: "Concepts", items: ["OOP", "Data Structures", "Algorithms", "Problem Solving"] },
     { icon: "git", en: "Tools", items: ["Git", "GitHub", "Docker", "Visual Studio Code"] }
   ];
   var JOURNEY = [
     {
-      dates: { en: "JUL 2026 \u2013 PRESENT" },
+      dates: { en: "COMPLETED DEC 2026" },
       pos: { en: "Front-End Web Development Trainee" },
-      comp: { en: "Digital Egypt Youth (DEY) \xB7 Digital Egypt Pioneers Initiative" },
+      comp: { en: "Digital Egypt Pioneers Initiative (DEPI) \xB7 iLearn" },
       bullets: {
         en: [
-          "Completing 200+ hours of hybrid, project-based training across 6+ core technologies: HTML, CSS, JavaScript, C#, ASP.NET Core and SQL Server.",
-          "Built and debugged 5+ full-stack features using OOP principles and RESTful API design in guided practical projects.",
-          "Worked with fellow trainees on 10+ structured exercises: teamwork, code review and problem solving."
+          "Completed Front-End training at iLearn covering HTML5, CSS3, JavaScript, TypeScript and React.js.",
+          "Delivered Maharty, a local services platform, as the team graduation project, developing the administration and moderation area.",
+          "Worked within a development team using Git and GitHub for version control and collaboration."
         ]
       },
-      ach: { en: "200+ hours \xB7 6+ technologies" }
+      ach: { en: "DEPI Graduate \xB7 Maharty" }
     },
     {
       dates: { en: "2026 \u2013 PRESENT" },
-      pos: { en: "Back-End Development" },
-      comp: { en: "Core Skills & Technologies" },
+      pos: { en: "Full-Stack Development" },
+      comp: { en: "Currently Studying" },
       bullets: {
         en: [
-          "Server-side development with C#, ASP.NET Core, Node.js and Express.js.",
-          "Database design and data access with SQL Server, T-SQL and ADO.NET.",
+          "Server-side development with Node.js and Express.js.",
+          "Database design and data access with MongoDB and Mongoose.",
           "Building and consuming RESTful APIs, with Docker basics for deployment."
         ]
       },
-      ach: { en: "ASP.NET Core \xB7 Node.js \xB7 SQL Server \xB7 REST APIs" }
+      ach: { en: "Node.js \xB7 Express.js \xB7 MongoDB \xB7 REST APIs" }
     },
     {
       dates: { en: "2025 \u2013 2029 (EXPECTED)" },
@@ -569,64 +569,68 @@
     }
   ];
   var PROJECTS = [
-    {
-      code: "P-01",
-      img: "assets/images/project-furniture.png",
-      title: { en: "Royal Furniture" },
-      sub: { en: "Furniture E-commerce Website" },
-      desc: {
-        en: "A fully responsive furniture website with 5+ sections including navigation, product showcase and a modern UI layout. Mobile-first, tested across 3 screen breakpoints with structured semantic markup."
-      },
-      tech: ["HTML5", "CSS3", "Responsive", "Mobile-first"],
-      href: "https://shetaya07-maker.github.io/Royal-Furniture",
-      btn: { en: "View Live Site \u2197" }
-    },
-    {
-      code: "P-02",
-      img: "assets/images/project-cafe.png",
-      title: { en: "Caffeine Cove" },
-      sub: { en: "Coffee House Website" },
-      desc: {
-        en: "A modern, responsive coffee house website with a menu, testimonials, a booking call to action, dark mode, and favorites and cart counters. Built with HTML, CSS and JavaScript."
-      },
-      tech: ["HTML5", "CSS3", "JavaScript", "Responsive"],
-      href: "https://shetaya07-maker.github.io/Caffeine-Cove/",
-      btn: { en: "View Live Site \u2197" }
-    },
-    {
-      code: "P-03",
-      img: "assets/images/project-movies.png",
-      title: { en: "Movie Explorer" },
-      sub: { en: "React Movie Discovery App" },
-      desc: {
-        en: "A React app to browse popular movies, search, view details and save favorites. Built from an assessment brief with reusable components and live movie data."
-      },
-      tech: ["React", "JavaScript", "REST API", "Vercel"],
-      href: "https://movie-explorer-rho-rust.vercel.app",
-      btn: { en: "View Live Site \u2197" }
-    }
+  {
+    code: "P-01",
+    img: "assets/images/project-maharty.svg",
+    title: { en: "Maharty — Local Services Platform" },
+    sub: { en: "DEPI Graduation Project · Admin & Moderation" },
+    desc: { en: "A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area: admin main page, user management and dispute handling." },
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
+    href: "https://github.com/shetaya07-maker/Maharty-Local-Services-Platform",
+    btn: { en: "View on GitHub ↗" },
+  },
+  {
+    code: "P-02",
+    img: "assets/images/project-movies.png",
+    title: { en: "Movie Explorer" },
+    sub: { en: "React Movie Discovery App" },
+    desc: { en: "A React app to browse popular movies, search, view details and save favorites, built with reusable components and live movie data." },
+    tech: ["React.js", "TypeScript", "REST API", "Vercel"],
+    href: "https://movie-explorer-rho-rust.vercel.app",
+    btn: { en: "View Live Site ↗" },
+  },
+  {
+    code: "P-03",
+    img: "assets/images/project-cafe.png",
+    title: { en: "Caffeine Cove" },
+    sub: { en: "Café Website" },
+    desc: { en: "A modern, responsive café website built with React.js, TypeScript and Tailwind CSS, with a layout that adapts to all screen sizes." },
+    tech: ["React.js", "TypeScript", "Tailwind CSS", "Responsive"],
+    href: "https://shetaya07-maker.github.io/Caffeine-Cove/",
+    btn: { en: "View Live Site ↗" },
+  },
+  {
+    code: "P-04",
+    img: "assets/images/project-taskflow.svg",
+    title: { en: "TaskFlow" },
+    sub: { en: "Task Management App" },
+    desc: { en: "A React task management app with dashboard, search and filters, add/toggle/delete with confirmation and undo, and Playwright tests." },
+    tech: ["React.js", "TypeScript", "Playwright", "Responsive"],
+    href: "https://github.com/shetaya07-maker/task-flow-react",
+    btn: { en: "View on GitHub ↗" },
+  }
   ];
   var KPIS = [
     { value: 200, suffix: "+", pct: 90, label: { en: "Training Hours" }, desc: { en: "Structured, project-based training in OOP, database design and RESTful APIs." } },
-    { value: 10, suffix: "+", pct: 70, label: { en: "Technologies" }, desc: { en: "C#, ASP.NET Core, React.js, JavaScript, TypeScript, SQL Server and more." } },
+    { value: 10, suffix: "+", pct: 70, label: { en: "Technologies" }, desc: { en: "Node.js, Express.js, React.js, JavaScript, TypeScript, MongoDB and more." } },
     { value: 5, suffix: "", pct: 100, label: { en: "Certification Tracks" }, desc: { en: "Professional tracks completed with ProgrammingAdvices in 2026." } },
     { value: 15, suffix: "+", pct: 80, label: { en: "Levels Completed" }, desc: { en: "Programming fundamentals, databases and algorithms." } },
     { value: 2, suffix: "", pct: 50, label: { en: "Websites Deployed" }, desc: { en: "Fully responsive websites built from scratch." } }
   ];
   var CREDENTIALS = [
     {
-      key: "csharp",
-      name: { en: "C# TRACK" },
-      title: { en: "C# Track \xB7 5 levels" },
-      text: { en: "Object-oriented programming, data access and a full real-world project, from the ProgrammingAdvices curriculum." },
-      code: ["OOP in C#", "C# Level 1", "C# Level 2", "ADO.NET Connectivity", "Windows Services", "Full Real Project (DVLD)"]
+      key: "fullstack",
+      name: { en: "FULL-STACK" },
+      title: { en: "Full-Stack Study \xB7 Node & React" },
+      text: { en: "Studying Full-Stack skills: Node.js, Express.js, MongoDB and RESTful APIs, applied in practical projects." },
+      code: ["Node.js", "Express.js", "MongoDB", "RESTful APIs", "React.js", "TypeScript"]
     },
     {
       key: "db",
-      name: { en: "DATABASE" },
-      title: { en: "Database Track \xB7 3 levels" },
-      text: { en: "From SQL concepts to hands-on projects and advanced T-SQL." },
-      code: ["SQL Concepts & Practice", "SQL Projects & Practice", "T-SQL Level 2"]
+      name: { en: "MONGODB" },
+      title: { en: "MongoDB \xB7 Data Layer" },
+      text: { en: "Document data modeling with MongoDB and Mongoose in full-stack projects." },
+      code: ["MongoDB", "Mongoose", "Data Modeling"]
     },
     {
       key: "algo",
@@ -650,7 +654,7 @@
       code: ["Arabic: Native", "English: Conversational"]
     }
   ];
-  var TECH_ROW_A = ["C#", "ASP.NET Core", "SQL Server", "T-SQL", "ADO.NET", "REST APIs", "C++", "Python", "OOP"];
+  var TECH_ROW_A = ["Node.js", "Express.js", "MongoDB", "REST APIs", "TypeScript", "JavaScript", "Python", "Java", "OOP"];
   var TECH_ROW_B = ["React.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Bootstrap", "Node.js", "Express.js", "Docker", "Git", "GitHub", "VS Code"];
 
   // src/components/sections.js
@@ -816,7 +820,7 @@
       <div class="code-bar"><i></i><i></i><i></i><span>${esc(d.codeTitle)}</span></div>
 <pre><code><span class="k">const</span> <span class="v">ahmed</span> = {
   <span class="p">role</span>: <span class="s">'Full-Stack Developer'</span>,
-  <span class="p">stack</span>: [<span class="s">'ASP.NET Core'</span>, <span class="s">'React.js'</span>, <span class="s">'TypeScript'</span>, <span class="s">'SQL Server'</span>],
+  <span class="p">stack</span>: [<span class="s">'Node.js'</span>, <span class="s">'React.js'</span>, <span class="s">'TypeScript'</span>, <span class="s">'MongoDB'</span>],
   <span class="p">study</span>: <span class="s">'Computer Science &amp; AI, Damietta University'</span>,
   <span class="p">training</span>: <span class="s">'200+ hours'</span>,
   <span class="p">location</span>: <span class="s">'Damietta, Egypt'</span>,
@@ -1392,7 +1396,7 @@
       ["EP 01", "MINDSET", THEME.electricLime],
       ["EP 01", "THINK", THEME.electricPurple],
       ["EP 02", "TOOLBOX", THEME.electricLime],
-      ["EP 02", "C# \xB7 REACT", THEME.electricPurple],
+      ["EP 02", "NODE \xB7 REACT", THEME.electricPurple],
       ["EP 03", "JOURNEY", THEME.electricLime],
       ["EP 03", "TRAINING", THEME.electricPurple],
       ["EP 04", "PROJECTS", THEME.electricLime],

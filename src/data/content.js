@@ -9,40 +9,40 @@ export const CONTACTS = [
 ];
 
 export const SKILLS = [
-  { icon: '{ }', en: 'Languages', items: ['C++', 'C#', 'Python', 'JavaScript', 'TypeScript'] },
-  { icon: '</>', en: 'Web Development', items: ['HTML5', 'CSS3', 'React.js', 'Bootstrap', 'Responsive Web Design'] },
-  { icon: 'API', en: 'Backend', items: ['ASP.NET Core', 'Node.js', 'Express.js', 'RESTful APIs'] },
-  { icon: 'SQL', en: 'Databases', items: ['SQL Server', 'T-SQL', 'ADO.NET'] },
+  { icon: '{ }', en: 'Languages', items: ['JavaScript', 'TypeScript', 'Python', 'Java'] },
+  { icon: '</>', en: 'Web Development', items: ['HTML5', 'CSS3', 'React.js', 'TypeScript', 'Tailwind CSS', 'Responsive Web Design'] },
+  { icon: 'API', en: 'Backend', items: ['Node.js', 'Express.js', 'RESTful APIs'] },
+  { icon: 'SQL', en: 'Databases', items: ['MongoDB', 'Mongoose'] },
   { icon: 'O(n)', en: 'Concepts', items: ['OOP', 'Data Structures', 'Algorithms', 'Problem Solving'] },
   { icon: 'git', en: 'Tools', items: ['Git', 'GitHub', 'Docker', 'Visual Studio Code'] },
 ];
 
 export const JOURNEY = [
   {
-    dates: { en: 'JUL 2026 – PRESENT' },
+    dates: { en: 'COMPLETED DEC 2026' },
     pos: { en: 'Front-End Web Development Trainee' },
-    comp: { en: 'Digital Egypt Youth (DEY) · Digital Egypt Pioneers Initiative' },
+    comp: { en: 'Digital Egypt Pioneers Initiative (DEPI) · iLearn' },
     bullets: {
       en: [
-        'Completing 200+ hours of hybrid, project-based training across 6+ core technologies: HTML, CSS, JavaScript, C#, ASP.NET Core and SQL Server.',
-        'Built and debugged 5+ full-stack features using OOP principles and RESTful API design in guided practical projects.',
-        'Worked with fellow trainees on 10+ structured exercises: teamwork, code review and problem solving.',
+        'Completed Front-End training at iLearn covering HTML5, CSS3, JavaScript, TypeScript and React.js.',
+        'Delivered Maharty, a local services platform, as the team graduation project, developing the administration and moderation area.',
+        'Worked within a development team using Git and GitHub for version control and collaboration.',
       ],
     },
-    ach: { en: '200+ hours · 6+ technologies' },
+    ach: { en: 'DEPI Graduate · Maharty' },
   },
   {
     dates: { en: '2026 – PRESENT' },
-    pos: { en: 'Back-End Development' },
-    comp: { en: 'Core Skills & Technologies' },
+    pos: { en: 'Full-Stack Development' },
+    comp: { en: 'Currently Studying' },
     bullets: {
       en: [
-        'Server-side development with C#, ASP.NET Core, Node.js and Express.js.',
-        'Database design and data access with SQL Server, T-SQL and ADO.NET.',
+        'Server-side development with Node.js and Express.js.',
+        'Database design and data access with MongoDB and Mongoose.',
         'Building and consuming RESTful APIs, with Docker basics for deployment.',
       ],
     },
-    ach: { en: 'ASP.NET Core · Node.js · SQL Server · REST APIs' },
+    ach: { en: 'Node.js · Express.js · MongoDB · REST APIs' },
   },
   {
     dates: { en: '2025 – 2029 (EXPECTED)' },
@@ -61,45 +61,49 @@ export const JOURNEY = [
 export const PROJECTS = [
   {
     code: 'P-01',
-    img: 'assets/images/project-furniture.png',
-    title: { en: 'Royal Furniture' },
-    sub: { en: 'Furniture E-commerce Website' },
-    desc: {
-      en: 'A fully responsive furniture website with 5+ sections including navigation, product showcase and a modern UI layout. Mobile-first, tested across 3 screen breakpoints with structured semantic markup.',
-    },
-    tech: ['HTML5', 'CSS3', 'Responsive', 'Mobile-first'],
-    href: 'https://shetaya07-maker.github.io/Royal-Furniture',
-    btn: { en: 'View Live Site ↗' },
+    img: 'assets/images/project-maharty.svg',
+    title: { en: 'Maharty — Local Services Platform' },
+    sub: { en: 'DEPI Graduation Project · Admin & Moderation' },
+    desc: { en: 'A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area: admin main page, user management and dispute handling.' },
+    tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
+    href: 'https://github.com/shetaya07-maker/Maharty-Local-Services-Platform',
+    btn: { en: 'View on GitHub ↗' },
   },
   {
     code: 'P-02',
-    img: 'assets/images/project-cafe.png',
-    title: { en: 'Caffeine Cove' },
-    sub: { en: 'Coffee House Website' },
-    desc: {
-      en: 'A modern, responsive coffee house website with a menu, testimonials, a booking call to action, dark mode, and favorites and cart counters. Built with HTML, CSS and JavaScript.',
-    },
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive'],
-    href: 'https://shetaya07-maker.github.io/Caffeine-Cove/',
+    img: 'assets/images/project-movies.png',
+    title: { en: 'Movie Explorer' },
+    sub: { en: 'React Movie Discovery App' },
+    desc: { en: 'A React app to browse popular movies, search, view details and save favorites, built with reusable components and live movie data.' },
+    tech: ['React.js', 'TypeScript', 'REST API', 'Vercel'],
+    href: 'https://movie-explorer-rho-rust.vercel.app',
     btn: { en: 'View Live Site ↗' },
   },
   {
     code: 'P-03',
-    img: 'assets/images/project-movies.png',
-    title: { en: 'Movie Explorer' },
-    sub: { en: 'React Movie Discovery App' },
-    desc: {
-      en: 'A React app to browse popular movies, search, view details and save favorites. Built from an assessment brief with reusable components and live movie data.',
-    },
-    tech: ['React', 'JavaScript', 'REST API', 'Vercel'],
-    href: 'https://movie-explorer-rho-rust.vercel.app',
+    img: 'assets/images/project-cafe.png',
+    title: { en: 'Caffeine Cove' },
+    sub: { en: 'Café Website' },
+    desc: { en: 'A modern, responsive café website built with React.js, TypeScript and Tailwind CSS, with a layout that adapts to all screen sizes.' },
+    tech: ['React.js', 'TypeScript', 'Tailwind CSS', 'Responsive'],
+    href: 'https://shetaya07-maker.github.io/Caffeine-Cove/',
     btn: { en: 'View Live Site ↗' },
   },
+  {
+    code: 'P-04',
+    img: 'assets/images/project-taskflow.svg',
+    title: { en: 'TaskFlow' },
+    sub: { en: 'Task Management App' },
+    desc: { en: 'A React task management app with dashboard, search and filters, add/toggle/delete with confirmation and undo, and Playwright tests.' },
+    tech: ['React.js', 'TypeScript', 'Playwright', 'Responsive'],
+    href: 'https://github.com/shetaya07-maker/task-flow-react',
+    btn: { en: 'View on GitHub ↗' },
+  }
 ];
 
 export const KPIS = [
   { value: 200, suffix: '+', pct: 90, label: { en: 'Training Hours' }, desc: { en: 'Structured, project-based training in OOP, database design and RESTful APIs.' } },
-  { value: 10, suffix: '+', pct: 70, label: { en: 'Technologies' }, desc: { en: 'C#, ASP.NET Core, React.js, JavaScript, TypeScript, SQL Server and more.' } },
+  { value: 10, suffix: '+', pct: 70, label: { en: 'Technologies' }, desc: { en: 'Node.js, Express.js, React.js, JavaScript, TypeScript, MongoDB and more.' } },
   { value: 5, suffix: '', pct: 100, label: { en: 'Certification Tracks' }, desc: { en: 'Professional tracks completed with ProgrammingAdvices in 2026.' } },
   { value: 15, suffix: '+', pct: 80, label: { en: 'Levels Completed' }, desc: { en: 'Programming fundamentals, databases and algorithms.' } },
   { value: 2, suffix: '', pct: 50, label: { en: 'Websites Deployed' }, desc: { en: 'Fully responsive websites built from scratch.' } },
@@ -107,18 +111,18 @@ export const KPIS = [
 
 export const CREDENTIALS = [
   {
-    key: 'csharp',
-    name: { en: 'C# TRACK' },
-    title: { en: 'C# Track · 5 levels' },
-    text: { en: 'Object-oriented programming, data access and a full real-world project, from the ProgrammingAdvices curriculum.' },
-    code: ['OOP in C#', 'C# Level 1', 'C# Level 2', 'ADO.NET Connectivity', 'Windows Services', 'Full Real Project (DVLD)'],
+    key: 'fullstack',
+    name: { en: 'FULL-STACK' },
+    title: { en: 'Full-Stack Study · Node & React' },
+    text: { en: 'Studying Full-Stack skills: Node.js, Express.js, MongoDB and RESTful APIs, applied in practical projects.' },
+    code: ['Node.js', 'Express.js', 'MongoDB', 'RESTful APIs', 'React.js', 'TypeScript'],
   },
   {
     key: 'db',
-    name: { en: 'DATABASE' },
-    title: { en: 'Database Track · 3 levels' },
-    text: { en: 'From SQL concepts to hands-on projects and advanced T-SQL.' },
-    code: ['SQL Concepts & Practice', 'SQL Projects & Practice', 'T-SQL Level 2'],
+    name: { en: 'MONGODB' },
+    title: { en: 'MongoDB · Data Layer' },
+    text: { en: 'Document data modeling with MongoDB and Mongoose in full-stack projects.' },
+    code: ['MongoDB', 'Mongoose', 'Data Modeling'],
   },
   {
     key: 'algo',
@@ -143,5 +147,5 @@ export const CREDENTIALS = [
   },
 ];
 
-export const TECH_ROW_A = ['C#', 'ASP.NET Core', 'SQL Server', 'T-SQL', 'ADO.NET', 'REST APIs', 'C++', 'Python', 'OOP'];
+export const TECH_ROW_A = ['Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'TypeScript', 'JavaScript', 'Python', 'Java', 'OOP'];
 export const TECH_ROW_B = ['React.js', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap', 'Node.js', 'Express.js', 'Docker', 'Git', 'GitHub', 'VS Code'];

@@ -5,7 +5,7 @@ export const PERSONAL_INFO = {
   firstName: { en: 'AHMED' },
   lastName: { en: 'SHETAYA' },
   jobTitle: {
-    en: 'Full-Stack Developer | ASP.NET Core & React.js',
+    en: 'Full-Stack Developer | Node.js & React.js',
   },
   concept: {
     en: 'ONE MIND. FULL STACK POWER.',
