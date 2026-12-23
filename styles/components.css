@@ -1443,7 +1443,7 @@
 
 .sys-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
   perspective: 1100px;
 }
@@ -1497,7 +1497,7 @@
 }
 
 .sys-card-body {
-  padding: 16px;
+  padding: 12px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -1505,12 +1505,12 @@
 }
 
 .sys-card-body h3 {
-  font-size: 1.15rem;
+  font-size: 1rem;
   font-weight: 800;
 }
 
 .sys-card-body p {
-  font-size: 0.88rem;
+  font-size: 0.8rem;
   color: #25293A;
 }
 
