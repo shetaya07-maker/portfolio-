@@ -66,7 +66,7 @@ export const PROJECTS = [
     sub: { en: 'DEPI Graduation Project · Admin & Moderation' },
     desc: { en: 'A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area: admin main page, user management and dispute handling.' },
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
-    href: 'https://github.com/shetaya07-maker/Maharty-Local-Services-Platform',
+    href: 'https://maharty-self.vercel.app/',
     btn: { en: 'View on GitHub ↗' },
   },
   {
@@ -96,7 +96,7 @@ export const PROJECTS = [
     sub: { en: 'Task Management App' },
     desc: { en: 'A React task management app with dashboard, search and filters, add/toggle/delete with confirmation and undo, and Playwright tests.' },
     tech: ['React.js', 'TypeScript', 'Playwright', 'Responsive'],
-    href: 'https://github.com/shetaya07-maker/task-flow-react',
+    href: 'https://shetaya07-maker.github.io/task-flow-react/',
     btn: { en: 'View on GitHub ↗' },
   }
 ];
