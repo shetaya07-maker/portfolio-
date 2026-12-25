@@ -69,7 +69,7 @@ export const I18N = {
       title: 'The Developer Mind',
       bubbleTag: 'DEV PHILOSOPHY',
       summary:
-        'Full-Stack Developer who studied Computers and Artificial Intelligence at Damietta University. Trained in Front-End through the Digital Egypt Pioneers Initiative (DEPI) at iLearn with 195 hours of project-based training, and studied Back-End development with Node.js, Express.js, PostgreSQL and RESTful APIs. I build full-stack applications with React.js, Next.js and TypeScript, and write clean, maintainable code.',
+        "I studied Computers and Artificial Intelligence at Damietta University. I'm a Full-Stack Developer: I build front-end interfaces with React.js, Next.js and TypeScript, and I studied Back-End development with Node.js, Express.js, PostgreSQL and RESTful APIs, with 195 hours of project-based training through the Digital Egypt Pioneers Initiative (DEPI) at iLearn.",
       philosophy:
         'I build responsive interfaces, connect them to reliable backend services, and write clean, maintainable code. Model the data, design the API, then make the interface feel effortless.',
       keywords: [
@@ -217,7 +217,7 @@ export const I18N = {
       title: 'عقل المطوّر',
       bubbleTag: 'فلسفة المطوّر',
       summary:
-        'مطوّر Full-Stack، درست حاسبات وذكاء اصطناعي في جامعة دمياط. اتدربت على الواجهة الأمامية في مبادرة رواد مصر الرقمية (DEPI) بـ iLearn بـ١٩٥ ساعة تدريب عملي على مشاريع، ودرست الباك اند بـ Node.js وExpress.js وPostgreSQL وRESTful APIs. ببني تطبيقات متكاملة بـ React.js وNext.js وTypeScript، وبكتب كود نضيف وسهل الصيانة.',
+        'درست حاسبات وذكاء اصطناعي في جامعة دمياط، وأنا مطوّر Full-Stack: ببني واجهات أمامية بـ React.js وNext.js وTypeScript، ودرست الباك اند بـ Node.js وExpress.js وPostgreSQL وRESTful APIs، ومعايا ١٩٥ ساعة تدريب عملي على مشاريع من مبادرة رواد مصر الرقمية (DEPI) في iLearn.',
       philosophy:
         'ببني واجهات سريعة الاستجابة، وأربطها بخدمات باك اند مستقرة، وأكتب كود نضيف وسهل الصيانة. بنمذج البيانات، وأصمم الـ API، وبعدين أخلي الواجهة تبان سهلة.',
       keywords: [
