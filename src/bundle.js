@@ -2,7 +2,7 @@
   // src/data/i18n.js
   var I18N = {
     en: {
-      metaTitle: "Ahmed Shetaya \xB7 Full-Stack Developer | Node.js & React.js",
+      metaTitle: "Ahmed Shetaya \xB7 Full-Stack Developer | React, Next.js & TypeScript | Node.js | PostgreSQL",
       navLabel: "Portfolio Episodes",
       nav: {
         ep1: "01 \xB7 Mindset",
@@ -24,7 +24,7 @@
       },
       hero: {
         metaLeft: "DEVELOPER PORTFOLIO",
-        metaCenter: "FRONT-END \xB7 BACK-END \xB7 MONGODB",
+        metaCenter: "REACT \xB7 NEXT.JS \xB7 NODE.JS \xB7 POSTGRESQL",
         metaRight: "INTERACTIVE SHOWCASE",
         concept: "ONE MIND. FULL STACK POWER.",
         fullNameFirst: "AHMED",
@@ -33,14 +33,14 @@
         slogan: "FROM CODE TO PRODUCT.",
         rolePrefix: "DEV MATRIX:",
         roles: [
-          "Node.js Developer",
+          "Full-Stack Developer",
           "React Developer",
+          "Next.js Developer",
+          "TypeScript Developer",
+          "Node.js Developer",
           "Express.js Developer",
-          "MongoDB Developer",
-          "Front-End Builder",
-          "REST API Designer",
-          "Problem Solver",
-          "CS & AI Student"
+          "PostgreSQL Developer",
+          "REST API Designer"
         ],
         stickers: {
           a: "CODE MODE",
@@ -51,7 +51,7 @@
         sfxTag: "COMMIT!",
         cta: "EXPLORE MY CODE",
         scrollCue: "SCROLL TO ENTER THE DEV UNIVERSE",
-        ticker: "FROM CODE TO PRODUCT \u2726 FULL-STACK DEVELOPER \u2726 NODE.JS \u2726 EXPRESS.JS \u2726 REACT.JS \u2726 TYPESCRIPT \u2726 MONGODB \u2726 REST APIS \u2726 CLEAN CODE \u2726 "
+        ticker: "FROM CODE TO PRODUCT \u2726 FULL-STACK DEVELOPER \u2726 REACT.JS \u2726 NEXT.JS \u2726 TYPESCRIPT \u2726 NODE.JS \u2726 EXPRESS.JS \u2726 POSTGRESQL \u2726 RESTFUL APIS \u2726 CLEAN CODE \u2726 "
       },
       fly: {
         ep1: { tag: "EPISODE 01", title: "MINDSET", sub: "The Developer Mind" },
@@ -68,13 +68,13 @@
         enTitle: "THE DEVELOPER MIND",
         title: "The Developer Mind",
         bubbleTag: "DEV PHILOSOPHY",
-        summary: "Computer Science and AI student and Full-Stack Developer in training, with hands-on experience across 10+ technologies including Node.js, Express.js, React.js, JavaScript, TypeScript and MongoDB. 200+ hours of project-based training in OOP, database design and RESTful APIs.",
-        philosophy: "Good software starts with clean fundamentals. Model the data, design the API, then make the interface feel effortless. Clean, maintainable code beats clever code every time.",
+        summary: "Full-Stack Developer trained in Front-End through the Digital Egypt Pioneers Initiative (DEPI) at iLearn, building full-stack applications with React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL and RESTful APIs. 195 hours of project-based training.",
+        philosophy: "I build responsive interfaces, connect them to reliable backend services, and write clean, maintainable code. Model the data, design the API, then make the interface feel effortless.",
         keywords: [
           { word: "THINK", note: "Problem solving, data structures & algorithms" },
-          { word: "BUILD", note: "HTML, CSS, JavaScript, TypeScript & React" },
+          { word: "BUILD", note: "HTML, CSS, JavaScript, TypeScript, React & Next.js" },
           { word: "CONNECT", note: "Node.js, Express.js & RESTful APIs" },
-          { word: "STORE", note: "MongoDB & Mongoose" },
+          { word: "STORE", note: "PostgreSQL & MongoDB" },
           { word: "SHIP", note: "Git, GitHub, Docker & deployed websites" }
         ],
         diagramCaption: "SCROLL-LINKED DEV SYSTEM \xB7 THINK \u2192 BUILD \u2192 CONNECT \u2192 STORE \u2192 SHIP"
@@ -109,7 +109,7 @@
         num: "06",
         enTitle: "THE CREDENTIALS LAB",
         title: "The Credentials Lab",
-        hint: "ProgrammingAdvices certification tracks (5 tracks, 15+ levels, 2026) and education. Pick a step.",
+        hint: "ProgrammingAdvices tracks and courses (2026), the full-stack stack, education and languages. Pick a step.",
         code: "COMPLETED"
       },
       gallery: {
@@ -139,7 +139,7 @@
           ep3: "Every project taught me something new.",
           ep4: "Built from scratch, tested on every screen size.",
           ep5: "Hours of practice, one number at a time.",
-          systems: "Fifteen-plus levels, five tracks, and still learning.",
+          systems: "Five algorithm levels, four web courses, and still learning.",
           gallery: "These are the tools I reach for every day.",
           ep6: "Got an idea? Let's build it together."
         }
@@ -200,7 +200,7 @@
     firstName: { en: "AHMED" },
     lastName: { en: "SHETAYA" },
     jobTitle: {
-      en: "Full-Stack Developer | Node.js & React.js"
+      en: "Full-Stack Developer | React, Next.js & TypeScript | Node.js | PostgreSQL | RESTful APIs"
     },
     concept: {
       en: "ONE MIND. FULL STACK POWER."
@@ -223,7 +223,7 @@
     paper: "#FFFFFF"
   };
   var AUDIO_CONFIG = {
-    ambientSrc: "assets/audio/ambient-loop.mp3",
+    ambientSrc: "assets/audio/ambient.wav",
     ambientVolume: 0.24,
     sfxEnabledByDefault: true
   };
@@ -521,47 +521,43 @@
     { id: "cv", label: { en: "Download CV" }, value: "Ahmed-Shetaya-CV.pdf", href: "assets/cv/Ahmed-Shetaya-CV.pdf", action: { en: "Download CV" }, download: true }
   ];
   var SKILLS = [
-    { icon: "{ }", en: "Languages", items: ["JavaScript", "TypeScript", "Python", "Java"] },
-    { icon: "</>", en: "Web Development", items: ["HTML5", "CSS3", "React.js", "TypeScript", "Tailwind CSS", "Responsive Web Design"] },
+    { icon: "{ }", en: "Languages", items: ["JavaScript", "TypeScript"] },
+    { icon: "</>", en: "Frontend", items: ["HTML5", "CSS3", "React.js", "Next.js", "Tailwind CSS", "Bootstrap", "Responsive Web Design"] },
     { icon: "API", en: "Backend", items: ["Node.js", "Express.js", "RESTful APIs"] },
-    { icon: "SQL", en: "Databases", items: ["MongoDB", "Mongoose"] },
+    { icon: "SQL", en: "Databases", items: ["PostgreSQL", "MongoDB"] },
     { icon: "O(n)", en: "Concepts", items: ["OOP", "Data Structures", "Algorithms", "Problem Solving"] },
     { icon: "git", en: "Tools", items: ["Git", "GitHub", "Docker", "Visual Studio Code"] }
   ];
   var JOURNEY = [
     {
-      dates: { en: "COMPLETED DEC 2026" },
-      pos: { en: "Front-End Web Development Trainee" },
+      dates: { en: "COMPLETED 12/2026" },
+      pos: { en: "React Front-End Developer" },
       comp: { en: "Digital Egypt Pioneers Initiative (DEPI) \xB7 iLearn" },
       bullets: {
         en: [
-          "Completed Front-End training at iLearn covering HTML5, CSS3, JavaScript, TypeScript and React.js.",
+          "Completed 195 hours of hybrid, project-based Front-End training covering HTML5, CSS3, JavaScript, TypeScript, Bootstrap, React, Git & GitHub, Node.js + Express, Docker, prompt engineering and unit testing.",
           "Delivered Maharty, a local services platform, as the team graduation project, developing the administration and moderation area.",
           "Worked within a development team using Git and GitHub for version control and collaboration."
         ]
       },
-      ach: { en: "DEPI Graduate \xB7 Maharty" }
+      ach: { en: "DEPI Graduate \xB7 195 Hours" }
     },
     {
-      dates: { en: "2026 \u2013 PRESENT" },
-      pos: { en: "Full-Stack Development" },
-      comp: { en: "Currently Studying" },
+      dates: { en: "SINCE 2025" },
+      pos: { en: "Volunteer" },
+      comp: { en: "Min Agl Masr Family \xB7 Damietta University" },
       bullets: {
-        en: [
-          "Server-side development with Node.js and Express.js.",
-          "Database design and data access with MongoDB and Mongoose.",
-          "Building and consuming RESTful APIs, with Docker basics for deployment."
-        ]
+        en: ["Participate in student activities and help organize university events."]
       },
-      ach: { en: "Node.js \xB7 Express.js \xB7 MongoDB \xB7 REST APIs" }
+      ach: { en: "Student Activities \xB7 Damietta University" }
     },
     {
       dates: { en: "2025 \u2013 2029 (EXPECTED)" },
-      pos: { en: "Bachelor's Degree, Computer Science & AI" },
+      pos: { en: "Bachelor's Degree, Computers & Artificial Intelligence" },
       comp: { en: "Damietta University" },
       bullets: {
         en: [
-          "Computer Science and Artificial Intelligence student and Full-Stack Developer in training.",
+          "Computer Science and Artificial Intelligence student and Full-Stack Developer.",
           "Languages: Arabic (native), English (conversational)."
         ]
       },
@@ -569,93 +565,123 @@
     }
   ];
   var PROJECTS = [
-  {
-    code: "P-01",
-    img: "assets/images/project-maharty.svg",
-    title: { en: "Maharty — Local Services Platform" },
-    sub: { en: "DEPI Graduation Project · Admin & Moderation" },
-    desc: { en: "A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area: admin main page, user management and dispute handling." },
-    tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
-    href: "https://maharty-self.vercel.app/",
-    btn: { en: "View Live Site ↗" },
-  },
-  {
-    code: "P-02",
-    img: "assets/images/project-movies.png",
-    title: { en: "Movie Explorer" },
-    sub: { en: "React Movie Discovery App" },
-    desc: { en: "A React app to browse popular movies, search, view details and save favorites, built with reusable components and live movie data." },
-    tech: ["React.js", "TypeScript", "REST API", "Vercel"],
-    href: "https://movie-explorer-rho-rust.vercel.app",
-    btn: { en: "View Live Site ↗" },
-  },
-  {
-    code: "P-03",
-    img: "assets/images/project-cafe.png",
-    title: { en: "Caffeine Cove" },
-    sub: { en: "Café Website" },
-    desc: { en: "A modern, responsive café website built with React.js, TypeScript and Tailwind CSS, with a layout that adapts to all screen sizes." },
-    tech: ["React.js", "TypeScript", "Tailwind CSS", "Responsive"],
-    href: "https://shetaya07-maker.github.io/Caffeine-Cove/",
-    btn: { en: "View Live Site ↗" },
-  },
-  {
-    code: "P-04",
-    img: "assets/images/project-taskflow.svg",
-    title: { en: "TaskFlow" },
-    sub: { en: "Task Management App" },
-    desc: { en: "A React task management app with dashboard, search and filters, add/toggle/delete with confirmation and undo, and Playwright tests." },
-    tech: ["React.js", "TypeScript", "Playwright", "Responsive"],
-    href: "https://shetaya07-maker.github.io/task-flow-react/",
-    btn: { en: "View Live Site ↗" },
-  }
+    {
+      code: "P-01",
+      img: "assets/images/project-maharty.svg",
+      title: { en: "Maharty \u2014 Local Services Platform" },
+      sub: { en: "Graduation Project \xB7 Admin & Moderation" },
+      desc: { en: "A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area \u2014 admin main page, user management and dispute handling \u2014 with React.js, Node.js, Express.js and MongoDB." },
+      tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
+      href: "https://maharty-self.vercel.app/",
+      btn: { en: "View Live Site \u2197" }
+    },
+    {
+      code: "P-02",
+      img: "assets/images/project-movies.png",
+      title: { en: "Movie Explorer" },
+      sub: { en: "React Movie Discovery App" },
+      desc: { en: "A responsive movie discovery application built with React.js and TypeScript, focused on a clean interface and smooth browsing across screen sizes." },
+      tech: ["React.js", "TypeScript", "REST API", "Vercel"],
+      href: "https://movie-explorer-rho-rust.vercel.app",
+      btn: { en: "View Live Site \u2197" }
+    },
+    {
+      code: "P-03",
+      img: "assets/images/project-cafe.png",
+      title: { en: "Caffeine Cove" },
+      sub: { en: "Caf\xE9 Website" },
+      desc: { en: "A modern, responsive caf\xE9 website built with React.js, TypeScript and Tailwind CSS, with a layout that adapts to all screen sizes." },
+      tech: ["React.js", "TypeScript", "Tailwind CSS", "Responsive"],
+      href: "https://shetaya07-maker.github.io/Caffeine-Cove/",
+      btn: { en: "View Live Site \u2197" }
+    },
+    {
+      code: "P-04",
+      img: "assets/images/project-taskflow.svg",
+      title: { en: "TaskFlow" },
+      sub: { en: "Task Management App" },
+      desc: { en: "A React application for organizing and tracking tasks, with a clean, responsive interface for everyday task management." },
+      tech: ["React.js", "TypeScript", "Playwright", "Responsive"],
+      href: "https://shetaya07-maker.github.io/task-flow-react/",
+      btn: { en: "View Live Site \u2197" }
+    },
+    {
+      code: "P-05",
+      img: "assets/images/project-portfolio.png",
+      title: { en: "Portfolio \u2014 Personal Website" },
+      sub: { en: "This Site" },
+      desc: { en: "A personal portfolio website presenting my projects and technical skills in a responsive, modern layout that works across devices." },
+      tech: ["HTML5", "CSS3", "JavaScript", "Responsive"],
+      href: "https://shetaya07-maker.github.io/Portfolio/",
+      btn: { en: "View Live Site \u2197" }
+    },
+    {
+      code: "P-06",
+      img: "assets/images/project-furniture.png",
+      title: { en: "Royal Furniture" },
+      sub: { en: "Furniture Website" },
+      desc: { en: "A fully responsive furniture e-commerce website built with HTML5 and CSS3, spanning 5+ sections, with mobile-first design tested across 3 breakpoints." },
+      tech: ["HTML5", "CSS3", "Mobile-First", "Responsive"],
+      href: "https://shetaya07-maker.github.io/Royal_Furniture/",
+      btn: { en: "View Live Site \u2197" }
+    },
+    {
+      code: "P-07",
+      img: "assets/images/project-gathering.png",
+      title: { en: "The Gathering Table" },
+      sub: { en: "Restaurant Website" },
+      desc: { en: "A 4-section restaurant website with menu display, a login interface and responsive product cards built from 10+ reusable components." },
+      tech: ["HTML5", "CSS3", "JavaScript", "Responsive"],
+      href: "https://shetaya07-maker.github.io/The-Gathering-Table/",
+      btn: { en: "View Live Site \u2197" }
+    }
   ];
   var KPIS = [
-    { value: 200, suffix: "+", pct: 90, label: { en: "Training Hours" }, desc: { en: "Structured, project-based training in OOP, database design and RESTful APIs." } },
-    { value: 10, suffix: "+", pct: 70, label: { en: "Technologies" }, desc: { en: "Node.js, Express.js, React.js, JavaScript, TypeScript, MongoDB and more." } },
-    { value: 5, suffix: "", pct: 100, label: { en: "Certification Tracks" }, desc: { en: "Professional tracks completed with ProgrammingAdvices in 2026." } },
-    { value: 15, suffix: "+", pct: 80, label: { en: "Levels Completed" }, desc: { en: "Programming fundamentals, databases and algorithms." } },
-    { value: 2, suffix: "", pct: 50, label: { en: "Websites Deployed" }, desc: { en: "Fully responsive websites built from scratch." } }
+    { value: 195, suffix: "", pct: 90, label: { en: "Training Hours" }, desc: { en: "Hybrid, project-based Front-End training at DEPI (iLearn) in React, TypeScript, Node.js + Express, Docker and unit testing." } },
+    { value: 15, suffix: "+", pct: 80, label: { en: "Technologies" }, desc: { en: "React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, MongoDB and more." } },
+    { value: 7, suffix: "", pct: 100, label: { en: "Projects" }, desc: { en: "Full-stack and front-end projects, from Maharty to Caffeine Cove." } },
+    { value: 9, suffix: "", pct: 70, label: { en: "Certification Levels" }, desc: { en: "Five algorithms and data-structures levels plus four web and tools courses, ProgrammingAdvices 2026." } },
+    { value: 7, suffix: "", pct: 100, label: { en: "Live Websites" }, desc: { en: "Every project deployed and running on the web." } }
   ];
   var CREDENTIALS = [
-    {
-      key: "fullstack",
-      name: { en: "FULL-STACK" },
-      title: { en: "Full-Stack Study \xB7 Node & React" },
-      text: { en: "Studying Full-Stack skills: Node.js, Express.js, MongoDB and RESTful APIs, applied in practical projects." },
-      code: ["Node.js", "Express.js", "MongoDB", "RESTful APIs", "React.js", "TypeScript"]
-    },
-    {
-      key: "db",
-      name: { en: "MONGODB" },
-      title: { en: "MongoDB \xB7 Data Layer" },
-      text: { en: "Document data modeling with MongoDB and Mongoose in full-stack projects." },
-      code: ["MongoDB", "Mongoose", "Data Modeling"]
-    },
     {
       key: "algo",
       name: { en: "ALGORITHMS" },
       title: { en: "Algorithms & Data Structures \xB7 5 levels" },
-      text: { en: "Problem-solving practice and core data structures." },
+      text: { en: "Problem-solving practice and core data structures with ProgrammingAdvices (2026)." },
       code: ["Problem-Solving Level 1", "Problem-Solving Level 5", "Problem-Solving Level 6", "Data Structures Level 1", "Data Structures Level 2"]
     },
     {
       key: "web",
       name: { en: "WEB & TOOLS" },
       title: { en: "Web & Tools \xB7 4 courses" },
-      text: { en: "Front-end foundations, REST and version control." },
+      text: { en: "Front-end foundations, REST and version control with ProgrammingAdvices (2026)." },
       code: ["CSS Foundations Deep Dive", "Introduction to RESTful API", "Git & GitHub for Beginners", "Programming Foundations Level 1"]
+    },
+    {
+      key: "stack",
+      name: { en: "STACK" },
+      title: { en: "Full-Stack Stack" },
+      text: { en: "React.js, Next.js and TypeScript on the front end; Node.js, Express.js and PostgreSQL behind RESTful APIs." },
+      code: ["React.js", "Next.js", "TypeScript", "Node.js", "Express.js", "PostgreSQL", "RESTful APIs", "MongoDB"]
     },
     {
       key: "edu",
       name: { en: "EDUCATION" },
-      title: { en: "B.Sc. Computer Science & AI" },
+      title: { en: "B.Sc. Computers & Artificial Intelligence" },
       text: { en: "Damietta University, 2025 \u2013 2029 (expected)." },
+      code: ["Damietta University", "2025 \u2013 2029 (Expected)", "Computers & AI"]
+    },
+    {
+      key: "lang",
+      name: { en: "LANGUAGES" },
+      title: { en: "Arabic & English" },
+      text: { en: "Arabic native, English conversational." },
       code: ["Arabic: Native", "English: Conversational"]
     }
   ];
-  var TECH_ROW_A = ["Node.js", "Express.js", "MongoDB", "REST APIs", "TypeScript", "JavaScript", "Python", "Java", "OOP"];
-  var TECH_ROW_B = ["React.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Bootstrap", "Node.js", "Express.js", "Docker", "Git", "GitHub", "VS Code"];
+  var TECH_ROW_A = ["React.js", "Next.js", "TypeScript", "Node.js", "Express.js", "PostgreSQL", "MongoDB", "RESTful APIs", "Tailwind CSS"];
+  var TECH_ROW_B = ["JavaScript", "HTML5", "CSS3", "Bootstrap", "Git", "GitHub", "Docker", "VS Code", "OOP", "Data Structures", "Algorithms", "Problem Solving"];
 
   // src/components/sections.js
   var esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -820,9 +846,9 @@
       <div class="code-bar"><i></i><i></i><i></i><span>${esc(d.codeTitle)}</span></div>
 <pre><code><span class="k">const</span> <span class="v">ahmed</span> = {
   <span class="p">role</span>: <span class="s">'Full-Stack Developer'</span>,
-  <span class="p">stack</span>: [<span class="s">'Node.js'</span>, <span class="s">'React.js'</span>, <span class="s">'TypeScript'</span>, <span class="s">'MongoDB'</span>],
-  <span class="p">study</span>: <span class="s">'Computer Science &amp; AI, Damietta University'</span>,
-  <span class="p">training</span>: <span class="s">'200+ hours'</span>,
+  <span class="p">stack</span>: [<span class="s">'React.js'</span>, <span class="s">'Next.js'</span>, <span class="s">'TypeScript'</span>, <span class="s">'Node.js'</span>, <span class="s">'PostgreSQL'</span>],
+  <span class="p">study</span>: <span class="s">'Computers &amp; AI, Damietta University'</span>,
+  <span class="p">training</span>: <span class="s">'DEPI \xB7 195 hours'</span>,
   <span class="p">location</span>: <span class="s">'Damietta, Egypt'</span>,
   <span class="p">openTo</span>: <span class="s">'Junior roles &amp; real projects'</span>,
 };</code></pre>

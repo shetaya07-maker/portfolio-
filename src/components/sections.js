@@ -180,9 +180,9 @@ function renderStack(lang) {
       <div class="code-bar"><i></i><i></i><i></i><span>${esc(d.codeTitle)}</span></div>
 <pre><code><span class="k">const</span> <span class="v">ahmed</span> = {
   <span class="p">role</span>: <span class="s">'Full-Stack Developer'</span>,
-  <span class="p">stack</span>: [<span class="s">'Node.js'</span>, <span class="s">'React.js'</span>, <span class="s">'TypeScript'</span>, <span class="s">'MongoDB'</span>],
-  <span class="p">study</span>: <span class="s">'Computer Science &amp; AI, Damietta University'</span>,
-  <span class="p">training</span>: <span class="s">'200+ hours'</span>,
+  <span class="p">stack</span>: [<span class="s">'React.js'</span>, <span class="s">'Next.js'</span>, <span class="s">'TypeScript'</span>, <span class="s">'Node.js'</span>, <span class="s">'PostgreSQL'</span>],
+  <span class="p">study</span>: <span class="s">'Computers &amp; AI, Damietta University'</span>,
+  <span class="p">training</span>: <span class="s">'DEPI · 195 hours'</span>,
   <span class="p">location</span>: <span class="s">'Damietta, Egypt'</span>,
   <span class="p">openTo</span>: <span class="s">'Junior roles &amp; real projects'</span>,
 };</code></pre>

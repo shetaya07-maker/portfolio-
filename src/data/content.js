@@ -9,48 +9,44 @@ export const CONTACTS = [
 ];
 
 export const SKILLS = [
-  { icon: '{ }', en: 'Languages', items: ['JavaScript', 'TypeScript', 'Python', 'Java'] },
-  { icon: '</>', en: 'Web Development', items: ['HTML5', 'CSS3', 'React.js', 'TypeScript', 'Tailwind CSS', 'Responsive Web Design'] },
+  { icon: '{ }', en: 'Languages', items: ['JavaScript', 'TypeScript'] },
+  { icon: '</>', en: 'Frontend', items: ['HTML5', 'CSS3', 'React.js', 'Next.js', 'Tailwind CSS', 'Bootstrap', 'Responsive Web Design'] },
   { icon: 'API', en: 'Backend', items: ['Node.js', 'Express.js', 'RESTful APIs'] },
-  { icon: 'SQL', en: 'Databases', items: ['MongoDB', 'Mongoose'] },
+  { icon: 'SQL', en: 'Databases', items: ['PostgreSQL', 'MongoDB'] },
   { icon: 'O(n)', en: 'Concepts', items: ['OOP', 'Data Structures', 'Algorithms', 'Problem Solving'] },
   { icon: 'git', en: 'Tools', items: ['Git', 'GitHub', 'Docker', 'Visual Studio Code'] },
 ];
 
 export const JOURNEY = [
   {
-    dates: { en: 'COMPLETED DEC 2026' },
-    pos: { en: 'Front-End Web Development Trainee' },
+    dates: { en: 'COMPLETED 12/2026' },
+    pos: { en: 'React Front-End Developer' },
     comp: { en: 'Digital Egypt Pioneers Initiative (DEPI) · iLearn' },
     bullets: {
       en: [
-        'Completed Front-End training at iLearn covering HTML5, CSS3, JavaScript, TypeScript and React.js.',
+        'Completed 195 hours of hybrid, project-based Front-End training covering HTML5, CSS3, JavaScript, TypeScript, Bootstrap, React, Git & GitHub, Node.js + Express, Docker, prompt engineering and unit testing.',
         'Delivered Maharty, a local services platform, as the team graduation project, developing the administration and moderation area.',
         'Worked within a development team using Git and GitHub for version control and collaboration.',
       ],
     },
-    ach: { en: 'DEPI Graduate · Maharty' },
+    ach: { en: 'DEPI Graduate · 195 Hours' },
   },
   {
-    dates: { en: '2026 – PRESENT' },
-    pos: { en: 'Full-Stack Development' },
-    comp: { en: 'Currently Studying' },
+    dates: { en: 'SINCE 2025' },
+    pos: { en: 'Volunteer' },
+    comp: { en: 'Min Agl Masr Family · Damietta University' },
     bullets: {
-      en: [
-        'Server-side development with Node.js and Express.js.',
-        'Database design and data access with MongoDB and Mongoose.',
-        'Building and consuming RESTful APIs, with Docker basics for deployment.',
-      ],
+      en: ['Participate in student activities and help organize university events.'],
     },
-    ach: { en: 'Node.js · Express.js · MongoDB · REST APIs' },
+    ach: { en: 'Student Activities · Damietta University' },
   },
   {
     dates: { en: '2025 – 2029 (EXPECTED)' },
-    pos: { en: "Bachelor's Degree, Computer Science & AI" },
+    pos: { en: "Bachelor's Degree, Computers & Artificial Intelligence" },
     comp: { en: 'Damietta University' },
     bullets: {
       en: [
-        'Computer Science and Artificial Intelligence student and Full-Stack Developer in training.',
+        'Computer Science and Artificial Intelligence student and Full-Stack Developer.',
         'Languages: Arabic (native), English (conversational).',
       ],
     },
@@ -63,8 +59,8 @@ export const PROJECTS = [
     code: 'P-01',
     img: 'assets/images/project-maharty.svg',
     title: { en: 'Maharty — Local Services Platform' },
-    sub: { en: 'DEPI Graduation Project · Admin & Moderation' },
-    desc: { en: 'A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area: admin main page, user management and dispute handling.' },
+    sub: { en: 'Graduation Project · Admin & Moderation' },
+    desc: { en: 'A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area — admin main page, user management and dispute handling — with React.js, Node.js, Express.js and MongoDB.' },
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
     href: 'https://maharty-self.vercel.app/',
     btn: { en: 'View Live Site ↗' },
@@ -74,7 +70,7 @@ export const PROJECTS = [
     img: 'assets/images/project-movies.png',
     title: { en: 'Movie Explorer' },
     sub: { en: 'React Movie Discovery App' },
-    desc: { en: 'A React app to browse popular movies, search, view details and save favorites, built with reusable components and live movie data.' },
+    desc: { en: 'A responsive movie discovery application built with React.js and TypeScript, focused on a clean interface and smooth browsing across screen sizes.' },
     tech: ['React.js', 'TypeScript', 'REST API', 'Vercel'],
     href: 'https://movie-explorer-rho-rust.vercel.app',
     btn: { en: 'View Live Site ↗' },
@@ -94,58 +90,88 @@ export const PROJECTS = [
     img: 'assets/images/project-taskflow.svg',
     title: { en: 'TaskFlow' },
     sub: { en: 'Task Management App' },
-    desc: { en: 'A React task management app with dashboard, search and filters, add/toggle/delete with confirmation and undo, and Playwright tests.' },
+    desc: { en: 'A React application for organizing and tracking tasks, with a clean, responsive interface for everyday task management.' },
     tech: ['React.js', 'TypeScript', 'Playwright', 'Responsive'],
     href: 'https://shetaya07-maker.github.io/task-flow-react/',
     btn: { en: 'View Live Site ↗' },
-  }
+  },
+  {
+    code: 'P-05',
+    img: 'assets/images/project-portfolio.png',
+    title: { en: 'Portfolio — Personal Website' },
+    sub: { en: 'This Site' },
+    desc: { en: 'A personal portfolio website presenting my projects and technical skills in a responsive, modern layout that works across devices.' },
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive'],
+    href: 'https://shetaya07-maker.github.io/Portfolio/',
+    btn: { en: 'View Live Site ↗' },
+  },
+  {
+    code: 'P-06',
+    img: 'assets/images/project-furniture.png',
+    title: { en: 'Royal Furniture' },
+    sub: { en: 'Furniture Website' },
+    desc: { en: 'A fully responsive furniture e-commerce website built with HTML5 and CSS3, spanning 5+ sections, with mobile-first design tested across 3 breakpoints.' },
+    tech: ['HTML5', 'CSS3', 'Mobile-First', 'Responsive'],
+    href: 'https://shetaya07-maker.github.io/Royal_Furniture/',
+    btn: { en: 'View Live Site ↗' },
+  },
+  {
+    code: 'P-07',
+    img: 'assets/images/project-gathering.png',
+    title: { en: 'The Gathering Table' },
+    sub: { en: 'Restaurant Website' },
+    desc: { en: 'A 4-section restaurant website with menu display, a login interface and responsive product cards built from 10+ reusable components.' },
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive'],
+    href: 'https://shetaya07-maker.github.io/The-Gathering-Table/',
+    btn: { en: 'View Live Site ↗' },
+  },
 ];
 
 export const KPIS = [
-  { value: 200, suffix: '+', pct: 90, label: { en: 'Training Hours' }, desc: { en: 'Structured, project-based training in OOP, database design and RESTful APIs.' } },
-  { value: 10, suffix: '+', pct: 70, label: { en: 'Technologies' }, desc: { en: 'Node.js, Express.js, React.js, JavaScript, TypeScript, MongoDB and more.' } },
-  { value: 5, suffix: '', pct: 100, label: { en: 'Certification Tracks' }, desc: { en: 'Professional tracks completed with ProgrammingAdvices in 2026.' } },
-  { value: 15, suffix: '+', pct: 80, label: { en: 'Levels Completed' }, desc: { en: 'Programming fundamentals, databases and algorithms.' } },
-  { value: 2, suffix: '', pct: 50, label: { en: 'Websites Deployed' }, desc: { en: 'Fully responsive websites built from scratch.' } },
+  { value: 195, suffix: '', pct: 90, label: { en: 'Training Hours' }, desc: { en: 'Hybrid, project-based Front-End training at DEPI (iLearn) in React, TypeScript, Node.js + Express, Docker and unit testing.' } },
+  { value: 15, suffix: '+', pct: 80, label: { en: 'Technologies' }, desc: { en: 'React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, MongoDB and more.' } },
+  { value: 7, suffix: '', pct: 100, label: { en: 'Projects' }, desc: { en: 'Full-stack and front-end projects, from Maharty to Caffeine Cove.' } },
+  { value: 9, suffix: '', pct: 70, label: { en: 'Certification Levels' }, desc: { en: 'Five algorithms and data-structures levels plus four web and tools courses, ProgrammingAdvices 2026.' } },
+  { value: 7, suffix: '', pct: 100, label: { en: 'Live Websites' }, desc: { en: 'Every project deployed and running on the web.' } },
 ];
 
 export const CREDENTIALS = [
   {
-    key: 'fullstack',
-    name: { en: 'FULL-STACK' },
-    title: { en: 'Full-Stack Study · Node & React' },
-    text: { en: 'Studying Full-Stack skills: Node.js, Express.js, MongoDB and RESTful APIs, applied in practical projects.' },
-    code: ['Node.js', 'Express.js', 'MongoDB', 'RESTful APIs', 'React.js', 'TypeScript'],
-  },
-  {
-    key: 'db',
-    name: { en: 'MONGODB' },
-    title: { en: 'MongoDB · Data Layer' },
-    text: { en: 'Document data modeling with MongoDB and Mongoose in full-stack projects.' },
-    code: ['MongoDB', 'Mongoose', 'Data Modeling'],
-  },
-  {
     key: 'algo',
     name: { en: 'ALGORITHMS' },
     title: { en: 'Algorithms & Data Structures · 5 levels' },
-    text: { en: 'Problem-solving practice and core data structures.' },
+    text: { en: 'Problem-solving practice and core data structures with ProgrammingAdvices (2026).' },
     code: ['Problem-Solving Level 1', 'Problem-Solving Level 5', 'Problem-Solving Level 6', 'Data Structures Level 1', 'Data Structures Level 2'],
   },
   {
     key: 'web',
     name: { en: 'WEB & TOOLS' },
     title: { en: 'Web & Tools · 4 courses' },
-    text: { en: 'Front-end foundations, REST and version control.' },
+    text: { en: 'Front-end foundations, REST and version control with ProgrammingAdvices (2026).' },
     code: ['CSS Foundations Deep Dive', 'Introduction to RESTful API', 'Git & GitHub for Beginners', 'Programming Foundations Level 1'],
+  },
+  {
+    key: 'stack',
+    name: { en: 'STACK' },
+    title: { en: 'Full-Stack Stack' },
+    text: { en: 'React.js, Next.js and TypeScript on the front end; Node.js, Express.js and PostgreSQL behind RESTful APIs.' },
+    code: ['React.js', 'Next.js', 'TypeScript', 'Node.js', 'Express.js', 'PostgreSQL', 'RESTful APIs', 'MongoDB'],
   },
   {
     key: 'edu',
     name: { en: 'EDUCATION' },
-    title: { en: 'B.Sc. Computer Science & AI' },
+    title: { en: 'B.Sc. Computers & Artificial Intelligence' },
     text: { en: 'Damietta University, 2025 – 2029 (expected).' },
+    code: ['Damietta University', '2025 – 2029 (Expected)', 'Computers & AI'],
+  },
+  {
+    key: 'lang',
+    name: { en: 'LANGUAGES' },
+    title: { en: 'Arabic & English' },
+    text: { en: 'Arabic native, English conversational.' },
     code: ['Arabic: Native', 'English: Conversational'],
   },
 ];
 
-export const TECH_ROW_A = ['Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'TypeScript', 'JavaScript', 'Python', 'Java', 'OOP'];
-export const TECH_ROW_B = ['React.js', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap', 'Node.js', 'Express.js', 'Docker', 'Git', 'GitHub', 'VS Code'];
+export const TECH_ROW_A = ['React.js', 'Next.js', 'TypeScript', 'Node.js', 'Express.js', 'PostgreSQL', 'MongoDB', 'RESTful APIs', 'Tailwind CSS'];
+export const TECH_ROW_B = ['JavaScript', 'HTML5', 'CSS3', 'Bootstrap', 'Git', 'GitHub', 'Docker', 'VS Code', 'OOP', 'Data Structures', 'Algorithms', 'Problem Solving'];

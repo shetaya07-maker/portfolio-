@@ -1,7 +1,7 @@
 // English & Arabic UI dictionary for Ahmed Shetaya's portfolio
 export const I18N = {
   en: {
-    metaTitle: 'Ahmed Shetaya · Full-Stack Developer | Node.js & React.js',
+    metaTitle: 'Ahmed Shetaya · Full-Stack Developer | React, Next.js & TypeScript | Node.js | PostgreSQL',
     navLabel: 'Portfolio Episodes',
     nav: {
       ep1: '01 · Mindset',
@@ -23,7 +23,7 @@ export const I18N = {
     },
     hero: {
       metaLeft: 'DEVELOPER PORTFOLIO',
-      metaCenter: 'FRONT-END · BACK-END · DATABASE',
+      metaCenter: 'REACT · NEXT.JS · NODE.JS · POSTGRESQL',
       metaRight: 'INTERACTIVE SHOWCASE',
       concept: 'ONE MIND. FULL STACK POWER.',
       fullNameFirst: 'AHMED',
@@ -32,14 +32,14 @@ export const I18N = {
       slogan: 'FROM CODE TO PRODUCT.',
       rolePrefix: 'DEV MATRIX:',
       roles: [
-        'Node.js Developer',
+        'Full-Stack Developer',
         'React Developer',
+        'Next.js Developer',
+        'TypeScript Developer',
+        'Node.js Developer',
         'Express.js Developer',
-        'MongoDB Developer',
-        'Front-End Builder',
+        'PostgreSQL Developer',
         'REST API Designer',
-        'Problem Solver',
-        'CS & AI Student',
       ],
       stickers: {
         a: 'CODE MODE',
@@ -51,7 +51,7 @@ export const I18N = {
       cta: 'EXPLORE MY CODE',
       scrollCue: 'SCROLL TO ENTER THE DEV UNIVERSE',
       ticker:
-        'FROM CODE TO PRODUCT ✦ FULL-STACK DEVELOPER ✦ NODE.JS ✦ EXPRESS.JS ✦ REACT.JS ✦ TYPESCRIPT ✦ MONGODB ✦ REST APIS ✦ CLEAN CODE ✦ ',
+        'FROM CODE TO PRODUCT ✦ FULL-STACK DEVELOPER ✦ REACT.JS ✦ NEXT.JS ✦ TYPESCRIPT ✦ NODE.JS ✦ EXPRESS.JS ✦ POSTGRESQL ✦ RESTFUL APIS ✦ CLEAN CODE ✦ ',
     },
     fly: {
       ep1: { tag: 'EPISODE 01', title: 'MINDSET', sub: 'The Developer Mind' },
@@ -69,14 +69,14 @@ export const I18N = {
       title: 'The Developer Mind',
       bubbleTag: 'DEV PHILOSOPHY',
       summary:
-        'Computer Science and AI student and Full-Stack Developer in training, with hands-on experience across 10+ technologies including Node.js, Express.js, React.js, JavaScript, TypeScript and MongoDB. 200+ hours of project-based training in OOP, database design and RESTful APIs.',
+        'Full-Stack Developer trained in Front-End through the Digital Egypt Pioneers Initiative (DEPI) at iLearn, building full-stack applications with React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL and RESTful APIs. 195 hours of project-based training.',
       philosophy:
-        'Good software starts with clean fundamentals. Model the data, design the API, then make the interface feel effortless. Clean, maintainable code beats clever code every time.',
+        'I build responsive interfaces, connect them to reliable backend services, and write clean, maintainable code. Model the data, design the API, then make the interface feel effortless.',
       keywords: [
         { word: 'THINK', note: 'Problem solving, data structures & algorithms' },
-        { word: 'BUILD', note: 'HTML, CSS, JavaScript, TypeScript & React' },
+        { word: 'BUILD', note: 'HTML, CSS, JavaScript, TypeScript, React & Next.js' },
         { word: 'CONNECT', note: 'Node.js, Express.js & RESTful APIs' },
-        { word: 'STORE', note: 'MongoDB & Mongoose' },
+        { word: 'STORE', note: 'PostgreSQL & MongoDB' },
         { word: 'SHIP', note: 'Git, GitHub, Docker & deployed websites' },
       ],
       diagramCaption: 'SCROLL-LINKED DEV SYSTEM · THINK → BUILD → CONNECT → STORE → SHIP',
@@ -111,7 +111,7 @@ export const I18N = {
       num: '06',
       enTitle: 'THE CREDENTIALS LAB',
       title: 'The Credentials Lab',
-      hint: 'ProgrammingAdvices certification tracks (5 tracks, 15+ levels, 2026) and education. Pick a step.',
+      hint: 'ProgrammingAdvices tracks and courses (2026), the full-stack stack, education and languages. Pick a step.',
       code: 'COMPLETED',
     },
     gallery: {
@@ -142,7 +142,7 @@ export const I18N = {
         ep3: 'Every project taught me something new.',
         ep4: 'Built from scratch, tested on every screen size.',
         ep5: 'Hours of practice, one number at a time.',
-        systems: 'Fifteen-plus levels, five tracks, and still learning.',
+        systems: 'Five algorithm levels, four web courses, and still learning.',
         gallery: 'These are the tools I reach for every day.',
         ep6: "Got an idea? Let's build it together.",
       },
