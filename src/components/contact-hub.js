@@ -26,7 +26,7 @@ export function renderContactHub(lang) {
     return `
       <article class="contact-card" style="--i:${idx}">
         <h3>${item.label[lang] || item.label.en}</h3>
-        <p class="contact-val ltr-inline">${item.value}</p>
+        <p class="contact-val ltr-inline">${(lang === 'ar' && item.valueAr) || item.value}</p>
         <a class="contact-btn" href="${item.href}"${ext}${dl}>${item.action[lang] || item.action.en}</a>
       </article>`;
   }).join('');

@@ -18,7 +18,7 @@ function renderSkills(lang) {
         <span class="skill-icon code-icon">${esc(s.icon)}</span>
         <span class="skill-num">${String(i + 1).padStart(2, '0')}</span>
       </div>
-      <h3 class="skill-en">${esc(s.en)}</h3>
+      <h3 class="skill-en">${esc(pick(s, lang))}</h3>
       <div class="sys-tech-row">${s.items.map((t) => `<span>${esc(t)}</span>`).join('')}</div>
     </article>`
   ).join('')}</div>`;

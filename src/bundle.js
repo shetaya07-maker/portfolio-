@@ -2,20 +2,20 @@
   // src/data/i18n.js
   var I18N = {
     en: {
-      metaTitle: "Ahmed Shetaya \xB7 Full-Stack Developer | React, Next.js & TypeScript | Node.js | PostgreSQL",
+      metaTitle: "Ahmed Shetaya · Full-Stack Developer | React, Next.js & TypeScript | Node.js | PostgreSQL",
       navLabel: "Portfolio Episodes",
       nav: {
-        ep1: "01 \xB7 Mindset",
-        ep2: "02 \xB7 Toolbox",
-        ep3: "03 \xB7 Journey",
-        ep4: "04 \xB7 Projects",
-        ep5: "05 \xB7 Numbers",
-        systems: "06 \xB7 Credentials",
-        gallery: "07 \xB7 Stack",
-        ep6: "08 \xB7 Contact"
+        ep1: "01 · Mindset",
+        ep2: "02 · Toolbox",
+        ep3: "03 · Journey",
+        ep4: "04 · Projects",
+        ep5: "05 · Numbers",
+        systems: "06 · Credentials",
+        gallery: "07 · Stack",
+        ep6: "08 · Contact"
       },
       controls: {
-        langBtn: "EN",
+        langBtn: "AR",
         langAria: "Language",
         soundLabel: "Ambient Audio",
         sfxLabel: "UI SFX",
@@ -24,7 +24,7 @@
       },
       hero: {
         metaLeft: "DEVELOPER PORTFOLIO",
-        metaCenter: "REACT \xB7 NEXT.JS \xB7 NODE.JS \xB7 POSTGRESQL",
+        metaCenter: "REACT · NEXT.JS · NODE.JS · POSTGRESQL",
         metaRight: "INTERACTIVE SHOWCASE",
         concept: "ONE MIND. FULL STACK POWER.",
         fullNameFirst: "AHMED",
@@ -51,7 +51,7 @@
         sfxTag: "COMMIT!",
         cta: "EXPLORE MY CODE",
         scrollCue: "SCROLL TO ENTER THE DEV UNIVERSE",
-        ticker: "FROM CODE TO PRODUCT \u2726 FULL-STACK DEVELOPER \u2726 REACT.JS \u2726 NEXT.JS \u2726 TYPESCRIPT \u2726 NODE.JS \u2726 EXPRESS.JS \u2726 POSTGRESQL \u2726 RESTFUL APIS \u2726 CLEAN CODE \u2726 "
+        ticker: "FROM CODE TO PRODUCT ✦ FULL-STACK DEVELOPER ✦ REACT.JS ✦ NEXT.JS ✦ TYPESCRIPT ✦ NODE.JS ✦ EXPRESS.JS ✦ POSTGRESQL ✦ RESTFUL APIS ✦ CLEAN CODE ✦ "
       },
       fly: {
         ep1: { tag: "EPISODE 01", title: "MINDSET", sub: "The Developer Mind" },
@@ -61,14 +61,14 @@
         ep5: { tag: "EPISODE 05", title: "NUMBERS", sub: "Behind The Numbers" },
         systems: { tag: "EPISODE 06", title: "CERTS", sub: "The Credentials Lab" },
         gallery: { tag: "EPISODE 07", title: "STACK", sub: "The Tech Stack" },
-        ep6: { tag: "FINALE \xB7 08", title: "CONTACT", sub: "Let's Build Something" }
+        ep6: { tag: "FINALE · 08", title: "CONTACT", sub: "Let's Build Something" }
       },
       ep1: {
         num: "01",
         enTitle: "THE DEVELOPER MIND",
         title: "The Developer Mind",
         bubbleTag: "DEV PHILOSOPHY",
-        summary: "Full-Stack Developer trained in Front-End through the Digital Egypt Pioneers Initiative (DEPI) at iLearn, building full-stack applications with React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL and RESTful APIs. 195 hours of project-based training.",
+        summary: "Full-Stack Developer who studied Computers and Artificial Intelligence at Damietta University. Trained in Front-End through the Digital Egypt Pioneers Initiative (DEPI) at iLearn with 195 hours of project-based training, and studied Back-End development with Node.js, Express.js, PostgreSQL and RESTful APIs. I build full-stack applications with React.js, Next.js and TypeScript, and write clean, maintainable code.",
         philosophy: "I build responsive interfaces, connect them to reliable backend services, and write clean, maintainable code. Model the data, design the API, then make the interface feel effortless.",
         keywords: [
           { word: "THINK", note: "Problem solving, data structures & algorithms" },
@@ -77,7 +77,7 @@
           { word: "STORE", note: "PostgreSQL & MongoDB" },
           { word: "SHIP", note: "Git, GitHub, Docker & deployed websites" }
         ],
-        diagramCaption: "SCROLL-LINKED DEV SYSTEM \xB7 THINK \u2192 BUILD \u2192 CONNECT \u2192 STORE \u2192 SHIP"
+        diagramCaption: "SCROLL-LINKED DEV SYSTEM · THINK → BUILD → CONNECT → STORE → SHIP"
       },
       ep2: {
         num: "02",
@@ -142,6 +142,150 @@
           systems: "Five algorithm levels, four web courses, and still learning.",
           gallery: "These are the tools I reach for every day.",
           ep6: "Got an idea? Let's build it together."
+        }
+      }
+    },
+    ar: {
+      metaTitle: "أحمد شتيه · مطوّر Full-Stack | React, Next.js & TypeScript | Node.js | PostgreSQL",
+      navLabel: "أقسام البورتفوليو",
+      nav: {
+        ep1: "٠١ · العقلية",
+        ep2: "٠٢ · الأدوات",
+        ep3: "٠٣ · الرحلة",
+        ep4: "٠٤ · المشاريع",
+        ep5: "٠٥ · الأرقام",
+        systems: "٠٦ · الشهادات",
+        gallery: "٠٧ · التقنيات",
+        ep6: "٠٨ · تواصل"
+      },
+      controls: {
+        langBtn: "EN",
+        langAria: "اللغة",
+        soundLabel: "موسيقى خلفية",
+        sfxLabel: "مؤثرات الواجهة",
+        sfxOn: "SFX ON",
+        sfxOff: "SFX OFF"
+      },
+      hero: {
+        metaLeft: "بورتفوليو مطوّر",
+        metaCenter: "REACT · NEXT.JS · NODE.JS · POSTGRESQL",
+        metaRight: "عرض تفاعلي",
+        concept: "عقل واحد. قوة Full-Stack.",
+        fullNameFirst: "أحمد",
+        fullNameLast: "شتيه",
+        jobTitle: "مطوّر FULL-STACK",
+        slogan: "من الكود إلى المنتج.",
+        rolePrefix: "مصفوفة المطوّر:",
+        roles: [
+          "مطوّر Full-Stack",
+          "مطوّر React",
+          "مطوّر Next.js",
+          "مطوّر TypeScript",
+          "مطوّر Node.js",
+          "مطوّر Express.js",
+          "مطوّر PostgreSQL",
+          "مصمم RESTful APIs"
+        ],
+        stickers: {
+          a: "وضع الكود",
+          b: "كود نضيف",
+          c: "جاهز للنشر",
+          d: "FULL-STACK"
+        },
+        sfxTag: "COMMIT!",
+        cta: "استكشف الكود",
+        scrollCue: "انزل لتدخل عالم المطوّرين",
+        ticker: "من الكود إلى المنتج ✦ مطوّر Full-Stack ✦ REACT.JS ✦ NEXT.JS ✦ TYPESCRIPT ✦ NODE.JS ✦ EXPRESS.JS ✦ POSTGRESQL ✦ RESTFUL APIS ✦ كود نضيف ✦ "
+      },
+      fly: {
+        ep1: { tag: "الحلقة ٠١", title: "العقلية", sub: "عقل المطوّر" },
+        ep2: { tag: "الحلقة ٠٢", title: "الأدوات", sub: "صندوق أدوات المطوّر" },
+        ep3: { tag: "الحلقة ٠٣", title: "الرحلة", sub: "رحلة التعلّم" },
+        ep4: { tag: "الحلقة ٠٤", title: "المشاريع", sub: "غرفة البناء" },
+        ep5: { tag: "الحلقة ٠٥", title: "الأرقام", sub: "خلف الأرقام" },
+        systems: { tag: "الحلقة ٠٦", title: "الشهادات", sub: "مختبر الشهادات" },
+        gallery: { tag: "الحلقة ٠٧", title: "التقنيات", sub: "التقنيات التي أعمل بها" },
+        ep6: { tag: "الختام · ٠٨", title: "تواصل", sub: "لنبنِ شيئًا معًا" }
+      },
+      ep1: {
+        num: "٠١",
+        enTitle: "THE DEVELOPER MIND",
+        title: "عقل المطوّر",
+        bubbleTag: "فلسفة المطوّر",
+        summary: "مطوّر Full-Stack، درست حاسبات وذكاء اصطناعي في جامعة دمياط. اتدربت على الواجهة الأمامية في مبادرة رواد مصر الرقمية (DEPI) بـ iLearn بـ١٩٥ ساعة تدريب عملي على مشاريع، ودرست الباك اند بـ Node.js وExpress.js وPostgreSQL وRESTful APIs. ببني تطبيقات متكاملة بـ React.js وNext.js وTypeScript، وبكتب كود نضيف وسهل الصيانة.",
+        philosophy: "ببني واجهات سريعة الاستجابة، وأربطها بخدمات باك اند مستقرة، وأكتب كود نضيف وسهل الصيانة. بنمذج البيانات، وأصمم الـ API، وبعدين أخلي الواجهة تبان سهلة.",
+        keywords: [
+          { word: "فكّر", note: "حل المشكلات وهياكل البيانات والخوارزميات" },
+          { word: "ابنِ", note: "HTML وCSS وJavaScript وTypeScript وReact وNext.js" },
+          { word: "اربط", note: "Node.js وExpress.js وRESTful APIs" },
+          { word: "خزّن", note: "PostgreSQL وMongoDB" },
+          { word: "انشر", note: "Git وGitHub وDocker ومواقع منشورة" }
+        ],
+        diagramCaption: "نظام المطوّر مرتبط بالتمرير · فكّر → ابنِ → اربط → خزّن → انشر"
+      },
+      ep2: {
+        num: "٠٢",
+        enTitle: "THE DEV TOOLBOX",
+        title: "صندوق أدوات المطوّر",
+        hint: "مرّر على أي بطاقة لترى اللغات وأطر العمل والأدوات في كل مجموعة."
+      },
+      ep3: {
+        num: "٠٣",
+        enTitle: "THE LEARNING JOURNEY",
+        title: "رحلة التعلّم",
+        hint: "مسارات التدريب والبرامج والجامعة: الطريق حتى الآن.",
+        what: "ما فعلته",
+        highlight: "أبرز نقطة"
+      },
+      ep4: {
+        num: "٠٤",
+        enTitle: "THE BUILD ROOM",
+        title: "غرفة البناء",
+        hint: "مواقع وتطبيقات مبنية من الصفر."
+      },
+      ep5: {
+        num: "٠٥",
+        enTitle: "BEHIND THE NUMBERS",
+        title: "خلف الأرقام",
+        hint: "ساعات وتقنيات ومشاريع، كما هي في السيرة الذاتية."
+      },
+      systems: {
+        num: "٠٦",
+        enTitle: "THE CREDENTIALS LAB",
+        title: "مختبر الشهادات",
+        hint: "مسارات ودورات ProgrammingAdvices (٢٠٢٦)، وتقنيات الـ Full-Stack، والتعليم واللغات. اختر خطوة.",
+        code: "مكتمل"
+      },
+      gallery: {
+        num: "٠٧",
+        enTitle: "THE TECH STACK",
+        title: "التقنيات",
+        hint: "الأدوات التي أبني بها. اسحب أو مرّر على الشرائط.",
+        railTitle: "تقنيات أعمل بها",
+        railDesc: "لغات وأطر عمل وقواعد بيانات وأدوات من صندوق أدواتي.",
+        pill: "٢١ تقنية",
+        codeTitle: "ahmed.profile.ts"
+      },
+      ep6: {
+        num: "٠٨",
+        enTitle: "LET'S BUILD SOMETHING",
+        title: "لنبنِ شيئًا معًا.",
+        subtitle: "بتدوّر على مطوّر Full-Stack مبتدئ أو زميل لمشروع حقيقي؟ كلّمني، وننشر حاجة شغالة فعلًا."
+      },
+      narrator: {
+        label: "دليل المطوّر",
+        toggleAria: "تشغيل دليل المطوّر",
+        closeAria: "تصغير رسالة الدليل",
+        lines: {
+          hero: "أهلًا، أنا أحمد. انزل تحت تشوف إزاي الكود بيبقى منتج.",
+          ep1: "أي تطبيق كويس بيبدأ بأساسيات نضيفة.",
+          ep2: "لغات وأطر عمل وقواعد بيانات: صندوق الأدوات.",
+          ep3: "كل مشروع علّمني حاجة جديدة.",
+          ep4: "مبني من الصفر ومتجرّب على كل مقاس شاشة.",
+          ep5: "ساعات تدريب، رقم رقم.",
+          systems: "خمس مستويات خوارزميات وأربع دورات ويب، ولسه بتعلّم.",
+          gallery: "دي الأدوات اللي بستخدمها كل يوم.",
+          ep6: "عندك فكرة؟ نبنيها مع بعض."
         }
       }
     }
@@ -513,162 +657,166 @@
 
   // src/data/content.js
   var CONTACTS = [
-    { id: "email", label: { en: "Email" }, value: "shetaya07@gmail.com", href: "mailto:shetaya07@gmail.com", action: { en: "Send Email" } },
-    { id: "phone", label: { en: "Phone" }, value: "+20 101 533 5819", href: "tel:+201015335819", action: { en: "Call Me" } },
-    { id: "github", label: { en: "GitHub" }, value: "github.com/shetaya07-maker", href: "https://github.com/shetaya07-maker", action: { en: "Open GitHub" } },
-    { id: "linkedin", label: { en: "LinkedIn" }, value: "linkedin.com/in/ahmed-shetaya", href: "https://www.linkedin.com/in/ahmed-shetaya", action: { en: "Open LinkedIn" } },
-    { id: "location", label: { en: "Location" }, value: "Damietta, Egypt", href: "https://www.google.com/maps/search/?api=1&query=Damietta,Egypt", action: { en: "View Map" } },
-    { id: "cv", label: { en: "Download CV" }, value: "Ahmed-Shetaya-CV.pdf", href: "assets/cv/Ahmed-Shetaya-CV.pdf", action: { en: "Download CV" }, download: true }
+    { id: "email", label: { en: "Email", ar: "البريد الإلكتروني" }, value: "shetaya07@gmail.com", href: "mailto:shetaya07@gmail.com", action: { en: "Send Email", ar: "ابعت إيميل" } },
+    { id: "phone", label: { en: "Phone", ar: "الهاتف" }, value: "+20 101 533 5819", href: "tel:+201015335819", action: { en: "Call Me", ar: "اتصل بي" } },
+    { id: "github", label: { en: "GitHub", ar: "GitHub" }, value: "github.com/shetaya07-maker", href: "https://github.com/shetaya07-maker", action: { en: "Open GitHub", ar: "افتح GitHub" } },
+    { id: "linkedin", label: { en: "LinkedIn", ar: "LinkedIn" }, value: "linkedin.com/in/ahmed-shetaya", href: "https://www.linkedin.com/in/ahmed-shetaya", action: { en: "Open LinkedIn", ar: "افتح LinkedIn" } },
+    { id: "location", label: { en: "Location", ar: "الموقع" }, value: "Damietta, Egypt", valueAr: "دمياط، مصر", href: "https://www.google.com/maps/search/?api=1&query=Damietta,Egypt", action: { en: "View Map", ar: "اعرض الخريطة" } },
+    { id: "cv", label: { en: "Download CV", ar: "تحميل السيرة الذاتية" }, value: "Ahmed-Shetaya-CV.pdf", href: "assets/cv/Ahmed-Shetaya-CV.pdf", action: { en: "Download CV", ar: "تحميل السيرة" }, download: true }
   ];
   var SKILLS = [
-    { icon: "{ }", en: "Languages", items: ["JavaScript", "TypeScript"] },
-    { icon: "</>", en: "Frontend", items: ["HTML5", "CSS3", "React.js", "Next.js", "Tailwind CSS", "Bootstrap", "Responsive Web Design"] },
-    { icon: "API", en: "Backend", items: ["Node.js", "Express.js", "RESTful APIs"] },
-    { icon: "SQL", en: "Databases", items: ["PostgreSQL", "MongoDB"] },
-    { icon: "O(n)", en: "Concepts", items: ["OOP", "Data Structures", "Algorithms", "Problem Solving"] },
-    { icon: "git", en: "Tools", items: ["Git", "GitHub", "Docker", "Visual Studio Code"] }
+    { icon: "{ }", en: "Languages", ar: "اللغات", items: ["JavaScript", "TypeScript"] },
+    { icon: "</>", en: "Frontend", ar: "الواجهة الأمامية", items: ["HTML5", "CSS3", "React.js", "Next.js", "Tailwind CSS", "Bootstrap", "Responsive Web Design"] },
+    { icon: "API", en: "Backend", ar: "الباك اند", items: ["Node.js", "Express.js", "RESTful APIs"] },
+    { icon: "SQL", en: "Databases", ar: "قواعد البيانات", items: ["PostgreSQL", "MongoDB"] },
+    { icon: "O(n)", en: "Concepts", ar: "المفاهيم", items: ["OOP", "Data Structures", "Algorithms", "Problem Solving"] },
+    { icon: "git", en: "Tools", ar: "الأدوات", items: ["Git", "GitHub", "Docker", "Visual Studio Code"] }
   ];
   var JOURNEY = [
     {
-      dates: { en: "COMPLETED 12/2026" },
-      pos: { en: "React Front-End Developer" },
-      comp: { en: "Digital Egypt Pioneers Initiative (DEPI) \xB7 iLearn" },
+      dates: { en: "COMPLETED 12/2026", ar: "مكتمل ١٢/٢٠٢٦" },
+      pos: { en: "React Front-End Developer", ar: "مطوّر React للواجهة الأمامية" },
+      comp: { en: "Digital Egypt Pioneers Initiative (DEPI) · iLearn", ar: "مبادرة رواد مصر الرقمية (DEPI) · iLearn" },
       bullets: {
         en: [
           "Completed 195 hours of hybrid, project-based Front-End training covering HTML5, CSS3, JavaScript, TypeScript, Bootstrap, React, Git & GitHub, Node.js + Express, Docker, prompt engineering and unit testing.",
           "Delivered Maharty, a local services platform, as the team graduation project, developing the administration and moderation area.",
           "Worked within a development team using Git and GitHub for version control and collaboration."
+        ],
+        ar: [
+          "أكملت ١٩٥ ساعة تدريب هجين قائم على المشاريع في الواجهة الأمامية، شملت HTML5 وCSS3 وJavaScript وTypeScript وBootstrap وReact وGit & GitHub وNode.js + Express وDocker وهندسة الأوامر (Prompt Engineering) واختبارات الوحدة (Unit Testing).",
+          "سلّمت مشروع مهارتي، منصة خدمات محلية، كمشروع تخرّج الفريق، وطوّرت منطقة الإدارة والإشراف.",
+          "اشتغلت داخل فريق تطوير باستخدام Git وGitHub لإدارة الإصدارات والتعاون."
         ]
       },
-      ach: { en: "DEPI Graduate \xB7 195 Hours" }
+      ach: { en: "DEPI Graduate · 195 Hours", ar: "خريج DEPI · ١٩٥ ساعة" }
     },
     {
-      dates: { en: "2026" },
-      pos: { en: "Back-End Development" },
-      comp: { en: "Node.js \xB7 Express.js \xB7 RESTful APIs" },
+      dates: { en: "2026", ar: "٢٠٢٦" },
+      pos: { en: "Back-End Development", ar: "تطوير الباك اند" },
+      comp: { en: "Node.js · Express.js · RESTful APIs", ar: "Node.js · Express.js · RESTful APIs" },
       bullets: {
         en: [
           "Back-end work in Node.js and Express.js: building RESTful APIs and connecting them to PostgreSQL and MongoDB data layers.",
           "Applied on Maharty, where the administration and moderation area I built runs on Node.js, Express.js and MongoDB."
+        ],
+        ar: [
+          "عمل على الباك اند بـ Node.js وExpress.js: بناء RESTful APIs وربطها بقواعد بيانات PostgreSQL وMongoDB.",
+          "مطبّق في مهارتي، حيث منطقة الإدارة والإشراف التي بنيتها تعمل بـ Node.js وExpress.js وMongoDB."
         ]
       },
-      ach: { en: "Node.js \xB7 Express.js \xB7 PostgreSQL \xB7 MongoDB" }
+      ach: { en: "Node.js · Express.js · PostgreSQL · MongoDB", ar: "Node.js · Express.js · PostgreSQL · MongoDB" }
     },
     {
-      dates: { en: "SINCE 2025" },
-      pos: { en: "Volunteer" },
-      comp: { en: "Min Agl Masr Family \xB7 Damietta University" },
+      dates: { en: "SINCE 2025", ar: "منذ ٢٠٢٥" },
+      pos: { en: "Volunteer", ar: "متطوّع" },
+      comp: { en: "Min Agl Masr Family · Damietta University", ar: "أسرة من أجل مصر · جامعة دمياط" },
       bullets: {
-        en: ["Participate in student activities and help organize university events."]
+        en: ["Participate in student activities and help organize university events."],
+        ar: ["أشارك في أنشطة الطلاب وأساعد في تنظيم فعاليات الجامعة."]
       },
-      ach: { en: "Student Activities \xB7 Damietta University" }
+      ach: { en: "Student Activities · Damietta University", ar: "أنشطة طلابية · جامعة دمياط" }
     },
     {
-      dates: { en: "2025 \u2013 2029 (EXPECTED)" },
-      pos: { en: "Bachelor's Degree, Computers & Artificial Intelligence" },
-      comp: { en: "Damietta University" },
+      dates: { en: "2025 – 2029 (EXPECTED)", ar: "٢٠٢٥ – ٢٠٢٩ (متوقع)" },
+      pos: { en: "Bachelor's Degree, Computers & Artificial Intelligence", ar: "بكالوريوس الحاسبات والذكاء الاصطناعي" },
+      comp: { en: "Damietta University", ar: "جامعة دمياط" },
       bullets: {
         en: [
           "Computer Science and Artificial Intelligence student and Full-Stack Developer.",
           "Languages: Arabic (native), English (conversational)."
+        ],
+        ar: [
+          "طالب في الحاسبات والذكاء الاصطناعي ومطوّر Full-Stack.",
+          "اللغات: العربية (لغة أم)، الإنجليزية (محادثة)."
         ]
       },
-      ach: { en: "CS & AI \xB7 Class of 2029" }
+      ach: { en: "CS & AI · Class of 2029", ar: "حاسبات وذكاء اصطناعي · دفعة ٢٠٢٩" }
     }
   ];
   var PROJECTS = [
     {
       code: "P-01",
       img: "assets/images/project-maharty.png",
-      title: { en: "Maharty \u2014 Local Services Platform" },
-      sub: { en: "Graduation Project \xB7 Admin & Moderation" },
-      desc: { en: "A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area \u2014 admin main page, user management and dispute handling \u2014 with React.js, Node.js, Express.js and MongoDB." },
+      title: { en: "Maharty — Local Services Platform", ar: "مهارتي — منصة خدمات محلية" },
+      sub: { en: "Graduation Project · Admin & Moderation", ar: "مشروع التخرج · الإدارة والإشراف" },
+      desc: { en: "A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area — admin main page, user management and dispute handling — with React.js, Node.js, Express.js and MongoDB.", ar: "منصة خدمات محلية تربط العملاء بالمهنيين في مصر. طوّرت منطقة الإدارة والإشراف — الصفحة الرئيسية للإدارة وإدارة المستخدمين ومعالجة النزاعات — بـ React.js وNode.js وExpress.js وMongoDB." },
       tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
       href: "https://maharty-self.vercel.app/",
-      btn: { en: "View Live Site \u2197" }
+      btn: { en: "View Live Site ↗", ar: "افتح الموقع ↗" }
     },
     {
       code: "P-02",
       img: "assets/images/project-movies.png",
-      title: { en: "Movie Explorer" },
-      sub: { en: "React Movie Discovery App" },
-      desc: { en: "A responsive movie discovery application built with React.js and TypeScript, focused on a clean interface and smooth browsing across screen sizes." },
+      title: { en: "Movie Explorer", ar: "Movie Explorer" },
+      sub: { en: "React Movie Discovery App", ar: "تطبيق React لاكتشاف الأفلام" },
+      desc: { en: "A responsive movie discovery application built with React.js and TypeScript, focused on a clean interface and smooth browsing across screen sizes.", ar: "تطبيق لاكتشاف الأفلام سريع الاستجابة مبني بـ React.js وTypeScript، يركّز على واجهة نضيفة وتصفح سلس على كل مقاسات الشاشات." },
       tech: ["React.js", "TypeScript", "REST API", "Vercel"],
       href: "https://movie-explorer-rho-rust.vercel.app",
-      btn: { en: "View Live Site \u2197" }
+      btn: { en: "View Live Site ↗", ar: "افتح الموقع ↗" }
     },
     {
       code: "P-03",
       img: "assets/images/project-cafe.png",
-      title: { en: "Caffeine Cove" },
-      sub: { en: "Caf\xE9 Website" },
-      desc: { en: "A modern, responsive caf\xE9 website built with React.js, TypeScript and Tailwind CSS, with a layout that adapts to all screen sizes." },
+      title: { en: "Caffeine Cove", ar: "Caffeine Cove" },
+      sub: { en: "Café Website", ar: "موقع كافيه" },
+      desc: { en: "A modern, responsive café website built with React.js, TypeScript and Tailwind CSS, with a layout that adapts to all screen sizes.", ar: "موقع كافيه حديث وسريع الاستجابة مبني بـ React.js وTypeScript وTailwind CSS، بتصميم يتكيّف مع كل مقاسات الشاشات." },
       tech: ["React.js", "TypeScript", "Tailwind CSS", "Responsive"],
       href: "https://shetaya07-maker.github.io/Caffeine-Cove/",
-      btn: { en: "View Live Site \u2197" }
+      btn: { en: "View Live Site ↗", ar: "افتح الموقع ↗" }
     },
     {
       code: "P-04",
       img: "assets/images/project-taskflow.svg",
-      title: { en: "TaskFlow" },
-      sub: { en: "Task Management App" },
-      desc: { en: "A React application for organizing and tracking tasks, with a clean, responsive interface for everyday task management." },
+      title: { en: "TaskFlow", ar: "TaskFlow" },
+      sub: { en: "Task Management App", ar: "تطبيق إدارة المهام" },
+      desc: { en: "A React application for organizing and tracking tasks, with a clean, responsive interface for everyday task management.", ar: "تطبيق React لتنظيم المهام ومتابعتها، بواجهة نضيفة وسريعة الاستجابة للاستخدام اليومي." },
       tech: ["React.js", "TypeScript", "Playwright", "Responsive"],
       href: "https://shetaya07-maker.github.io/task-flow-react/",
-      btn: { en: "View Live Site \u2197" }
-    },
-    {
-      code: "P-05",
-      img: "assets/images/project-portfolio.png",
-      title: { en: "Portfolio \u2014 Personal Website" },
-      sub: { en: "Earlier Portfolio" },
-      desc: { en: "A personal portfolio website presenting my projects and technical skills in a responsive, modern layout that works across devices." },
-      tech: ["HTML5", "CSS3", "JavaScript", "Responsive"],
-      href: "https://shetaya07-maker.github.io/Portfolio/",
-      btn: { en: "View Live Site \u2197" }
+      btn: { en: "View Live Site ↗", ar: "افتح الموقع ↗" }
     }
   ];
   var KPIS = [
-    { value: 195, suffix: "", pct: 90, label: { en: "Training Hours" }, desc: { en: "Hybrid, project-based Front-End training at DEPI (iLearn) in React, TypeScript, Node.js + Express, Docker and unit testing." } },
-    { value: 15, suffix: "+", pct: 80, label: { en: "Technologies" }, desc: { en: "React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, MongoDB and more." } },
-    { value: 5, suffix: "", pct: 100, label: { en: "Projects" }, desc: { en: "Maharty, Movie Explorer, Caffeine Cove, TaskFlow and my portfolio." } },
-    { value: 9, suffix: "", pct: 70, label: { en: "Certification Levels" }, desc: { en: "Five algorithms and data-structures levels plus four web and tools courses, ProgrammingAdvices 2026." } },
-    { value: 5, suffix: "", pct: 100, label: { en: "Live Websites" }, desc: { en: "Every one of them deployed and running on the web." } }
+    { value: 195, suffix: "", pct: 90, label: { en: "Training Hours", ar: "ساعات التدريب" }, desc: { en: "Hybrid, project-based Front-End training at DEPI (iLearn) in React, TypeScript, Node.js + Express, Docker and unit testing.", ar: "تدريب هجين قائم على المشاريع في مبادرة رواد مصر الرقمية (iLearn) في React وTypeScript وNode.js + Express وDocker واختبارات الوحدة." } },
+    { value: 15, suffix: "+", pct: 80, label: { en: "Technologies", ar: "التقنيات" }, desc: { en: "React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, MongoDB and more.", ar: "React.js وNext.js وTypeScript وNode.js وExpress.js وPostgreSQL وMongoDB وغيرها." } },
+    { value: 4, suffix: "", pct: 100, label: { en: "Projects", ar: "المشاريع" }, desc: { en: "Maharty, Movie Explorer, Caffeine Cove and TaskFlow.", ar: "مهارتي، Movie Explorer، Caffeine Cove وTaskFlow." } },
+    { value: 9, suffix: "", pct: 70, label: { en: "Certification Levels", ar: "مستويات الشهادات" }, desc: { en: "Five algorithms and data-structures levels plus four web and tools courses, ProgrammingAdvices 2026.", ar: "خمسة مستويات في الخوارزميات وهياكل البيانات وأربع دورات في الويب والأدوات، ProgrammingAdvices ٢٠٢٦." } },
+    { value: 4, suffix: "", pct: 100, label: { en: "Live Websites", ar: "مواقع منشورة" }, desc: { en: "Every one of them deployed and running on the web.", ar: "كلها منشورة وتعمل على الإنترنت." } }
   ];
   var CREDENTIALS = [
     {
       key: "algo",
-      name: { en: "ALGORITHMS" },
-      title: { en: "Algorithms & Data Structures \xB7 5 levels" },
-      text: { en: "Problem-solving practice and core data structures with ProgrammingAdvices (2026)." },
+      name: { en: "ALGORITHMS", ar: "الخوارزميات" },
+      title: { en: "Algorithms & Data Structures · 5 levels", ar: "الخوارزميات وهياكل البيانات · ٥ مستويات" },
+      text: { en: "Problem-solving practice and core data structures with ProgrammingAdvices (2026).", ar: "تدريب على حل المشكلات وهياكل البيانات الأساسية مع ProgrammingAdvices (٢٠٢٦)." },
       code: ["Problem-Solving Level 1", "Problem-Solving Level 5", "Problem-Solving Level 6", "Data Structures Level 1", "Data Structures Level 2"]
     },
     {
       key: "web",
-      name: { en: "WEB & TOOLS" },
-      title: { en: "Web & Tools \xB7 4 courses" },
-      text: { en: "Front-end foundations, REST and version control with ProgrammingAdvices (2026)." },
+      name: { en: "WEB & TOOLS", ar: "الويب والأدوات" },
+      title: { en: "Web & Tools · 4 courses", ar: "الويب والأدوات · ٤ دورات" },
+      text: { en: "Front-end foundations, REST and version control with ProgrammingAdvices (2026).", ar: "أساسيات الواجهة الأمامية وREST وإدارة الإصدارات مع ProgrammingAdvices (٢٠٢٦)." },
       code: ["CSS Foundations Deep Dive", "Introduction to RESTful API", "Git & GitHub for Beginners", "Programming Foundations Level 1"]
     },
     {
       key: "stack",
-      name: { en: "STACK" },
-      title: { en: "Full-Stack Stack" },
-      text: { en: "React.js, Next.js and TypeScript on the front end; Node.js, Express.js and PostgreSQL behind RESTful APIs." },
+      name: { en: "STACK", ar: "التقنيات" },
+      title: { en: "Full-Stack Stack", ar: "تقنيات Full-Stack" },
+      text: { en: "React.js, Next.js and TypeScript on the front end; Node.js, Express.js and PostgreSQL behind RESTful APIs.", ar: "React.js وNext.js وTypeScript في الواجهة الأمامية؛ Node.js وExpress.js وPostgreSQL خلف RESTful APIs." },
       code: ["React.js", "Next.js", "TypeScript", "Node.js", "Express.js", "PostgreSQL", "RESTful APIs", "MongoDB"]
     },
     {
       key: "edu",
-      name: { en: "EDUCATION" },
-      title: { en: "B.Sc. Computers & Artificial Intelligence" },
-      text: { en: "Damietta University, 2025 \u2013 2029 (expected)." },
-      code: ["Damietta University", "2025 \u2013 2029 (Expected)", "Computers & AI"]
+      name: { en: "EDUCATION", ar: "التعليم" },
+      title: { en: "B.Sc. Computers & Artificial Intelligence", ar: "بكالوريوس الحاسبات والذكاء الاصطناعي" },
+      text: { en: "Damietta University, 2025 – 2029 (expected).", ar: "جامعة دمياط، ٢٠٢٥ – ٢٠٢٩ (متوقع)." },
+      code: ["Damietta University", "2025 – 2029 (Expected)", "Computers & AI"]
     },
     {
       key: "lang",
-      name: { en: "LANGUAGES" },
-      title: { en: "Arabic & English" },
-      text: { en: "Arabic native, English conversational." },
+      name: { en: "LANGUAGES", ar: "اللغات" },
+      title: { en: "Arabic & English", ar: "العربية والإنجليزية" },
+      text: { en: "Arabic native, English conversational.", ar: "العربية لغة أم، الإنجليزية محادثة." },
       code: ["Arabic: Native", "English: Conversational"]
     }
   ];
@@ -690,7 +838,7 @@
         <span class="skill-icon code-icon">${esc(s.icon)}</span>
         <span class="skill-num">${String(i + 1).padStart(2, "0")}</span>
       </div>
-      <h3 class="skill-en">${esc(s.en)}</h3>
+      <h3 class="skill-en">${esc(pick(s, lang))}</h3>
       <div class="sys-tech-row">${s.items.map((t) => `<span>${esc(t)}</span>`).join("")}</div>
     </article>`
     ).join("")}</div>`;
@@ -808,11 +956,11 @@
         <div class="ai-stage-readout">
           <h4>${esc(pick(c.title, lang))}</h4>
           <p>${esc(pick(c.text, lang))}</p>
-          <div class="cred-badge">${esc(d.code)} \xB7 2026</div>
+          <div class="cred-badge">${esc(d.code)} · 2026</div>
         </div>
         <div class="ai-prompt-box">
           <span class="ai-prompt-label">${esc(pick(c.title, lang))}</span>
-          <code>${c.code.map((l) => `<span class="cred-line">\u2713 ${esc(l)}</span>`).join("")}</code>
+          <code>${c.code.map((l) => `<span class="cred-line">✓ ${esc(l)}</span>`).join("")}</code>
         </div>
       </div>
     </div>`;
@@ -840,7 +988,7 @@
   <span class="p">role</span>: <span class="s">'Full-Stack Developer'</span>,
   <span class="p">stack</span>: [<span class="s">'React.js'</span>, <span class="s">'Next.js'</span>, <span class="s">'TypeScript'</span>, <span class="s">'Node.js'</span>, <span class="s">'PostgreSQL'</span>],
   <span class="p">study</span>: <span class="s">'Computers &amp; AI, Damietta University'</span>,
-  <span class="p">training</span>: <span class="s">'DEPI \xB7 195 hours'</span>,
+  <span class="p">training</span>: <span class="s">'DEPI · 195 hours'</span>,
   <span class="p">location</span>: <span class="s">'Damietta, Egypt'</span>,
   <span class="p">openTo</span>: <span class="s">'Junior roles &amp; real projects'</span>,
 };</code></pre>
@@ -891,7 +1039,7 @@
       return `
       <article class="contact-card" style="--i:${idx}">
         <h3>${item.label[lang] || item.label.en}</h3>
-        <p class="contact-val ltr-inline">${item.value}</p>
+        <p class="contact-val ltr-inline">${lang === "ar" && item.valueAr || item.value}</p>
         <a class="contact-btn" href="${item.href}"${ext}${dl}>${item.action[lang] || item.action.en}</a>
       </article>`;
     }).join("");
@@ -1414,7 +1562,7 @@
       ["EP 01", "MINDSET", THEME.electricLime],
       ["EP 01", "THINK", THEME.electricPurple],
       ["EP 02", "TOOLBOX", THEME.electricLime],
-      ["EP 02", "NODE \xB7 REACT", THEME.electricPurple],
+      ["EP 02", "NODE · REACT", THEME.electricPurple],
       ["EP 03", "JOURNEY", THEME.electricLime],
       ["EP 03", "TRAINING", THEME.electricPurple],
       ["EP 04", "PROJECTS", THEME.electricLime],
@@ -1424,7 +1572,7 @@
       ["EP 06", "CERTS", THEME.electricLime],
       ["EP 06", "15+ LEVELS", THEME.electricPurple],
       ["EP 07", "STACK", THEME.electricLime],
-      ["EP 07", "SQL \xB7 API", THEME.electricPurple],
+      ["EP 07", "SQL · API", THEME.electricPurple],
       ["EP 08", "CONTACT", THEME.electricLime],
       ["EP 08", "HIRE ME", THEME.electricPurple]
     ];
