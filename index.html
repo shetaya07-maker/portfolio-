@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="styles/layout.css?v=9">
   <link rel="stylesheet" href="styles/components.css?v=10">
   <link rel="stylesheet" href="styles/animations.css?v=9">
-  <link rel="stylesheet" href="styles/extra.css?v=4">
+  <link rel="stylesheet" href="styles/extra.css?v=5">
 </head>
 
 <body>
@@ -39,6 +39,7 @@
   <nav class="topnav" id="topnav" aria-label="Portfolio Episodes">
     <a class="nav-brand" href="#hero">AS · CODE</a>
     <div class="nav-links">
+      <a href="#about" data-i18n="nav.about">About</a>
       <a href="#ep1" data-i18n="nav.ep1">01 · Strategy</a>
       <a href="#ep2" data-i18n="nav.ep2">02 · Design Lab</a>
       <a href="#ep3" data-i18n="nav.ep3">03 · Lens</a>
@@ -134,6 +135,25 @@
   </header>
 
   <main>
+
+    <!-- About: plain introduction, before the episodes -->
+    <section class="ch dark" id="about">
+      <div class="wrap">
+        <div class="chead">
+          <span class="num" data-i18n="about.num">00</span>
+          <h2>
+            <span data-i18n="about.title">About Me</span>
+            <span class="en-head" data-i18n="about.enTitle">ABOUT ME</span>
+          </h2>
+        </div>
+        <div class="about-body">
+          <p class="about-lead" data-i18n="about.p1"></p>
+          <p class="about-p" data-i18n="about.p2"></p>
+          <p class="about-p" data-i18n="about.p3"></p>
+          <p class="about-p" data-i18n="about.p4"></p>
+        </div>
+      </div>
+    </section>
     <!-- Portal 01: STRATEGY -> EPISODE 01: THE STRATEGIC MIND -->
     <div class="fly" aria-hidden="true">
       <div class="flyt">
@@ -354,7 +374,7 @@
 
 
   <script src="src/vendor/three.min.js" defer></script>
-  <script src="src/bundle.js?v=24" defer></script>
+  <script src="src/bundle.js?v=26" defer></script>
   <script src="src/music.js?v=1" defer></script>
 </body>
 

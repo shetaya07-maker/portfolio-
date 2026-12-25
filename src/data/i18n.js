@@ -4,6 +4,7 @@ export const I18N = {
     metaTitle: 'Ahmed Shetaya · Full-Stack Developer | React, Next.js & TypeScript | Node.js | PostgreSQL',
     navLabel: 'Portfolio Episodes',
     nav: {
+      about: 'About',
       ep1: '01 · Mindset',
       ep2: '02 · Toolbox',
       ep3: '03 · Journey',
@@ -52,6 +53,15 @@ export const I18N = {
       scrollCue: 'SCROLL TO ENTER THE DEV UNIVERSE',
       ticker:
         'FROM CODE TO PRODUCT ✦ FULL-STACK DEVELOPER ✦ REACT.JS ✦ NEXT.JS ✦ TYPESCRIPT ✦ NODE.JS ✦ EXPRESS.JS ✦ POSTGRESQL ✦ RESTFUL APIS ✦ CLEAN CODE ✦ ',
+    },
+    about: {
+      num: '00',
+      title: 'About Me',
+      enTitle: 'ABOUT ME',
+      p1: "I'm Ahmed Shetaya, a Full-Stack Developer from Damietta, Egypt. I studied Computers and Artificial Intelligence at Damietta University, and trained in Front-End through the Digital Egypt Pioneers Initiative (DEPI) at iLearn — 195 hours of project-based training where I built React interfaces and worked on a team project.",
+      p2: "I build full-stack web applications: React.js, Next.js and TypeScript on the front end, and Node.js, Express.js, PostgreSQL and MongoDB with RESTful APIs on the back end. I care about clean, maintainable code and interfaces that feel effortless.",
+      p3: "Maharty is a local services platform connecting clients with craftsmen across Egypt, where I built the admin dashboard, user management and dispute handling. I have also built Movie Explorer, Caffeine Cove and TaskFlow.",
+      p4: "Outside of code, I completed ProgrammingAdvices certifications in Algorithms & Data Structures and web fundamentals, and I volunteer with Min Agl Masr Family at the university.",
     },
     fly: {
       ep1: { tag: 'EPISODE 01', title: 'MINDSET', sub: 'The Developer Mind' },
@@ -152,6 +162,7 @@ export const I18N = {
     metaTitle: 'أحمد شتيه · مطوّر Full-Stack | React, Next.js & TypeScript | Node.js | PostgreSQL',
     navLabel: 'أقسام البورتفوليو',
     nav: {
+      about: 'نبذة عني',
       ep1: '٠١ · العقلية',
       ep2: '٠٢ · الأدوات',
       ep3: '٠٣ · الرحلة',
@@ -200,6 +211,15 @@ export const I18N = {
       scrollCue: 'انزل لتدخل عالم المطوّرين',
       ticker:
         'من الكود إلى المنتج ✦ مطوّر Full-Stack ✦ REACT.JS ✦ NEXT.JS ✦ TYPESCRIPT ✦ NODE.JS ✦ EXPRESS.JS ✦ POSTGRESQL ✦ RESTFUL APIS ✦ كود نضيف ✦ ',
+    },
+    about: {
+      num: '٠٠',
+      title: 'نبذة عني',
+      enTitle: 'ABOUT ME',
+      p1: "أنا أحمد شتيه، مطوّر Full-Stack من دمياط، مصر. درست حاسبات وذكاء اصطناعي في جامعة دمياط، واتدربت على الواجهة الأمامية في مبادرة رواد مصر الرقمية (DEPI) بـ iLearn — ١٩٥ ساعة تدريب عملي على مشاريع، بنيت فيها واجهات بـ React واشتغلت على مشروع جماعي.",
+      p2: "ببني تطبيقات ويب متكاملة: React.js وNext.js وTypeScript في الواجهة، وNode.js وExpress.js وPostgreSQL وMongoDB وRESTful APIs في الباك اند. بيهمني الكود النضيف القابل للصيانة، والواجهة اللي تبان سهلة.",
+      p3: "مهارتي منصة خدمات محلية بتربط العملاء بالحرفيين في مصر، وبنيت فيها لوحة الأدمن وإدارة المستخدمين والشكاوى. وعندي كمان Movie Explorer وCaffeine Cove وTaskFlow.",
+      p4: "برّه الكود، خلّصت شهادات ProgrammingAdvices في Algorithms & Data Structures وأساسيات الويب، وبتطوّع في أسرة من أجل مصر بالجامعة.",
     },
     fly: {
       ep1: { tag: 'الحلقة ٠١', title: 'العقلية', sub: 'عقل المطوّر' },
