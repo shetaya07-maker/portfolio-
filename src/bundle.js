@@ -213,8 +213,8 @@
         title: "نبذة عني",
         enTitle: "ABOUT ME",
         p1: "أنا أحمد شتيه، مطوّر Full-Stack من دمياط، مصر. درست حاسبات وذكاء اصطناعي في جامعة دمياط، واتدربت على الواجهة الأمامية في مبادرة رواد مصر الرقمية (DEPI) بـ iLearn — ١٩٥ ساعة تدريب عملي على مشاريع، بنيت فيها واجهات بـ React واشتغلت على مشروع جماعي.",
-        p2: "ببني تطبيقات ويب متكاملة: React.js وNext.js وTypeScript في الواجهة، وNode.js وExpress.js وPostgreSQL وMongoDB وRESTful APIs في الباك اند. بيهمني الكود النضيف القابل للصيانة، والواجهة اللي تبان سهلة.",
-        p3: "مهارتي منصة خدمات محلية بتربط العملاء بالحرفيين في مصر، وبنيت فيها لوحة الأدمن وإدارة المستخدمين والشكاوى. وعندي كمان Movie Explorer وCaffeine Cove وTaskFlow.",
+        p2: "ببني تطبيقات ويب متكاملة: React.js، Next.js، TypeScript في الواجهة، وكمان Node.js، Express.js، PostgreSQL، MongoDB، RESTful APIs في الباك اند. بيهمني الكود النضيف القابل للصيانة، والواجهة اللي تبان سهلة.",
+        p3: "مهارتي منصة خدمات محلية بتربط العملاء بالحرفيين في مصر، وبنيت فيها لوحة الأدمن وإدارة المستخدمين والشكاوى. وعندي كمان Movie Explorer، Caffeine Cove، TaskFlow.",
         p4: "برّه الكود، خلّصت شهادات ProgrammingAdvices في Algorithms & Data Structures وأساسيات الويب، وبتطوّع في أسرة من أجل مصر بالجامعة."
       },
       fly: {
@@ -232,14 +232,14 @@
         enTitle: "THE DEVELOPER MIND",
         title: "عقل المطوّر",
         bubbleTag: "فلسفة المطوّر",
-        summary: "درست حاسبات وذكاء اصطناعي في جامعة دمياط، وأنا مطوّر Full-Stack: ببني واجهات أمامية بـ React.js وNext.js وTypeScript، ودرست الباك اند بـ Node.js وExpress.js وPostgreSQL وRESTful APIs، ومعايا ١٩٥ ساعة تدريب عملي على مشاريع من مبادرة رواد مصر الرقمية (DEPI) في iLearn.",
+        summary: "درست حاسبات وذكاء اصطناعي في جامعة دمياط، وأنا مطوّر Full-Stack: ببني واجهات أمامية بـ React.js، Next.js، TypeScript، ودرست الباك اند بـ Node.js، Express.js، PostgreSQL، RESTful APIs، ومعايا ١٩٥ ساعة تدريب عملي على مشاريع من مبادرة رواد مصر الرقمية (DEPI) في iLearn.",
         philosophy: "ببني واجهات سريعة الاستجابة، وأربطها بخدمات باك اند مستقرة، وأكتب كود نضيف وسهل الصيانة. بنمذج البيانات، وأصمم الـ API، وبعدين أخلي الواجهة تبان سهلة.",
         keywords: [
           { word: "فكّر", note: "حل المشكلات وهياكل البيانات والخوارزميات" },
-          { word: "ابنِ", note: "HTML وCSS وJavaScript وTypeScript وReact وNext.js" },
-          { word: "اربط", note: "Node.js وExpress.js وRESTful APIs" },
-          { word: "خزّن", note: "PostgreSQL وMongoDB" },
-          { word: "انشر", note: "Git وGitHub وDocker ومواقع منشورة" }
+          { word: "ابنِ", note: "HTML، CSS، JavaScript، TypeScript، React، Next.js" },
+          { word: "اربط", note: "Node.js، Express.js، RESTful APIs" },
+          { word: "خزّن", note: "PostgreSQL، MongoDB" },
+          { word: "انشر", note: "Git، GitHub، Docker ومواقع منشورة" }
         ],
         diagramCaption: "نظام المطوّر مرتبط بالتمرير · فكّر → ابنِ → اربط → خزّن → انشر"
       },
@@ -704,9 +704,9 @@
           "Worked within a development team using Git and GitHub for version control and collaboration."
         ],
         ar: [
-          "أكملت ١٩٥ ساعة تدريب هجين قائم على المشاريع في الواجهة الأمامية، شملت HTML5 وCSS3 وJavaScript وTypeScript وBootstrap وReact وGit & GitHub وNode.js + Express وDocker وهندسة الأوامر (Prompt Engineering) واختبارات الوحدة (Unit Testing).",
+          "أكملت ١٩٥ ساعة تدريب هجين قائم على المشاريع في الواجهة الأمامية، شملت HTML5، CSS3، JavaScript، TypeScript، Bootstrap، React، Git & GitHub، Node.js + Express، Docker وهندسة الأوامر (Prompt Engineering) واختبارات الوحدة (Unit Testing).",
           "سلّمت مشروع مهارتي، منصة خدمات محلية، كمشروع تخرّج الفريق، وطوّرت منطقة الإدارة والإشراف.",
-          "اشتغلت داخل فريق تطوير باستخدام Git وGitHub لإدارة الإصدارات والتعاون."
+          "اشتغلت داخل فريق تطوير باستخدام Git، GitHub لإدارة الإصدارات والتعاون."
         ]
       },
       ach: { en: "DEPI Graduate · 195 Hours", ar: "خريج DEPI · ١٩٥ ساعة" }
@@ -721,8 +721,8 @@
           "Applied on Maharty, where the administration and moderation area I built runs on Node.js, Express.js and MongoDB."
         ],
         ar: [
-          "عمل على الباك اند بـ Node.js وExpress.js: بناء RESTful APIs وربطها بقواعد بيانات PostgreSQL وMongoDB.",
-          "مطبّق في مهارتي، حيث منطقة الإدارة والإشراف التي بنيتها تعمل بـ Node.js وExpress.js وMongoDB."
+          "عمل على الباك اند بـ Node.js، Express.js: بناء RESTful APIs وربطها بقواعد بيانات PostgreSQL، MongoDB.",
+          "مطبّق في مهارتي، حيث منطقة الإدارة والإشراف التي بنيتها تعمل بـ Node.js، Express.js، MongoDB."
         ]
       },
       ach: { en: "Node.js · Express.js · PostgreSQL · MongoDB", ar: "Node.js · Express.js · PostgreSQL · MongoDB" }
@@ -760,7 +760,7 @@
       img: "assets/images/project-maharty.png",
       title: { en: "Maharty — Local Services Platform", ar: "مهارتي — منصة خدمات محلية" },
       sub: { en: "Graduation Project · Admin & Moderation", ar: "مشروع التخرج · الإدارة والإشراف" },
-      desc: { en: "A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area — admin main page, user management and dispute handling — with React.js, Node.js, Express.js and MongoDB.", ar: "منصة خدمات محلية تربط العملاء بالمهنيين في مصر. طوّرت منطقة الإدارة والإشراف — الصفحة الرئيسية للإدارة وإدارة المستخدمين ومعالجة النزاعات — بـ React.js وNode.js وExpress.js وMongoDB." },
+      desc: { en: "A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area — admin main page, user management and dispute handling — with React.js, Node.js, Express.js and MongoDB.", ar: "منصة خدمات محلية تربط العملاء بالمهنيين في مصر. طوّرت منطقة الإدارة والإشراف — الصفحة الرئيسية للإدارة وإدارة المستخدمين ومعالجة النزاعات — بـ React.js، Node.js، Express.js، MongoDB." },
       tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
       href: "https://maharty-self.vercel.app/",
       btn: { en: "View Live Site ↗", ar: "افتح الموقع ↗" }
@@ -770,7 +770,7 @@
       img: "assets/images/project-movies.png",
       title: { en: "Movie Explorer", ar: "Movie Explorer" },
       sub: { en: "React Movie Discovery App", ar: "تطبيق React لاكتشاف الأفلام" },
-      desc: { en: "A responsive movie discovery application built with React.js and TypeScript, focused on a clean interface and smooth browsing across screen sizes.", ar: "تطبيق لاكتشاف الأفلام سريع الاستجابة مبني بـ React.js وTypeScript، يركّز على واجهة نضيفة وتصفح سلس على كل مقاسات الشاشات." },
+      desc: { en: "A responsive movie discovery application built with React.js and TypeScript, focused on a clean interface and smooth browsing across screen sizes.", ar: "تطبيق لاكتشاف الأفلام سريع الاستجابة مبني بـ React.js، TypeScript، يركّز على واجهة نضيفة وتصفح سلس على كل مقاسات الشاشات." },
       tech: ["React.js", "TypeScript", "REST API", "Vercel"],
       href: "https://movie-explorer-rho-rust.vercel.app",
       btn: { en: "View Live Site ↗", ar: "افتح الموقع ↗" }
@@ -780,7 +780,7 @@
       img: "assets/images/project-cafe.png",
       title: { en: "Caffeine Cove", ar: "Caffeine Cove" },
       sub: { en: "Café Website", ar: "موقع كافيه" },
-      desc: { en: "A modern, responsive café website built with React.js, TypeScript and Tailwind CSS, with a layout that adapts to all screen sizes.", ar: "موقع كافيه حديث وسريع الاستجابة مبني بـ React.js وTypeScript وTailwind CSS، بتصميم يتكيّف مع كل مقاسات الشاشات." },
+      desc: { en: "A modern, responsive café website built with React.js, TypeScript and Tailwind CSS, with a layout that adapts to all screen sizes.", ar: "موقع كافيه حديث وسريع الاستجابة مبني بـ React.js، TypeScript، Tailwind CSS، بتصميم يتكيّف مع كل مقاسات الشاشات." },
       tech: ["React.js", "TypeScript", "Tailwind CSS", "Responsive"],
       href: "https://shetaya07-maker.github.io/Caffeine-Cove/",
       btn: { en: "View Live Site ↗", ar: "افتح الموقع ↗" }
@@ -797,9 +797,9 @@
     }
   ];
   var KPIS = [
-    { value: 195, suffix: "", pct: 90, label: { en: "Training Hours", ar: "ساعات التدريب" }, desc: { en: "Hybrid, project-based Front-End training at DEPI (iLearn) in React, TypeScript, Node.js + Express, Docker and unit testing.", ar: "تدريب هجين قائم على المشاريع في مبادرة رواد مصر الرقمية (iLearn) في React وTypeScript وNode.js + Express وDocker واختبارات الوحدة." } },
-    { value: 15, suffix: "+", pct: 80, label: { en: "Technologies", ar: "التقنيات" }, desc: { en: "React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, MongoDB and more.", ar: "React.js وNext.js وTypeScript وNode.js وExpress.js وPostgreSQL وMongoDB وغيرها." } },
-    { value: 4, suffix: "", pct: 100, label: { en: "Projects", ar: "المشاريع" }, desc: { en: "Maharty, Movie Explorer, Caffeine Cove and TaskFlow.", ar: "مهارتي، Movie Explorer، Caffeine Cove وTaskFlow." } },
+    { value: 195, suffix: "", pct: 90, label: { en: "Training Hours", ar: "ساعات التدريب" }, desc: { en: "Hybrid, project-based Front-End training at DEPI (iLearn) in React, TypeScript, Node.js + Express, Docker and unit testing.", ar: "تدريب هجين قائم على المشاريع في مبادرة رواد مصر الرقمية (iLearn) في React، TypeScript، Node.js + Express، Docker واختبارات الوحدة." } },
+    { value: 15, suffix: "+", pct: 80, label: { en: "Technologies", ar: "التقنيات" }, desc: { en: "React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, MongoDB and more.", ar: "React.js، Next.js، TypeScript، Node.js، Express.js، PostgreSQL، MongoDB وغيرها." } },
+    { value: 4, suffix: "", pct: 100, label: { en: "Projects", ar: "المشاريع" }, desc: { en: "Maharty, Movie Explorer, Caffeine Cove and TaskFlow.", ar: "مهارتي، Movie Explorer، Caffeine Cove، TaskFlow." } },
     { value: 9, suffix: "", pct: 70, label: { en: "Certification Levels", ar: "مستويات الشهادات" }, desc: { en: "Five algorithms and data-structures levels plus four web and tools courses, ProgrammingAdvices 2026.", ar: "خمسة مستويات في الخوارزميات وهياكل البيانات وأربع دورات في الويب والأدوات، ProgrammingAdvices ٢٠٢٦." } },
     { value: 4, suffix: "", pct: 100, label: { en: "Live Websites", ar: "مواقع منشورة" }, desc: { en: "Every one of them deployed and running on the web.", ar: "كلها منشورة وتعمل على الإنترنت." } }
   ];
@@ -815,14 +815,14 @@
       key: "web",
       name: { en: "WEB & TOOLS", ar: "الويب والأدوات" },
       title: { en: "Web & Tools · 4 courses", ar: "الويب والأدوات · ٤ دورات" },
-      text: { en: "Front-end foundations, REST and version control with ProgrammingAdvices (2026).", ar: "أساسيات الواجهة الأمامية وREST وإدارة الإصدارات مع ProgrammingAdvices (٢٠٢٦)." },
+      text: { en: "Front-end foundations, REST and version control with ProgrammingAdvices (2026).", ar: "أساسيات الواجهة الأمامية، ومقدمة في REST، وإدارة الإصدارات مع ProgrammingAdvices (٢٠٢٦)." },
       code: ["CSS Foundations Deep Dive", "Introduction to RESTful API", "Git & GitHub for Beginners", "Programming Foundations Level 1"]
     },
     {
       key: "stack",
       name: { en: "STACK", ar: "التقنيات" },
       title: { en: "Full-Stack Stack", ar: "تقنيات Full-Stack" },
-      text: { en: "React.js, Next.js and TypeScript on the front end; Node.js, Express.js and PostgreSQL behind RESTful APIs.", ar: "React.js وNext.js وTypeScript في الواجهة الأمامية؛ Node.js وExpress.js وPostgreSQL خلف RESTful APIs." },
+      text: { en: "React.js, Next.js and TypeScript on the front end; Node.js, Express.js and PostgreSQL behind RESTful APIs.", ar: "React.js، Next.js، TypeScript في الواجهة الأمامية؛ Node.js، Express.js، PostgreSQL خلف RESTful APIs." },
       code: ["React.js", "Next.js", "TypeScript", "Node.js", "Express.js", "PostgreSQL", "RESTful APIs", "MongoDB"]
     },
     {

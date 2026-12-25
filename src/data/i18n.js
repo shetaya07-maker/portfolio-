@@ -217,8 +217,8 @@ export const I18N = {
       title: 'نبذة عني',
       enTitle: 'ABOUT ME',
       p1: "أنا أحمد شتيه، مطوّر Full-Stack من دمياط، مصر. درست حاسبات وذكاء اصطناعي في جامعة دمياط، واتدربت على الواجهة الأمامية في مبادرة رواد مصر الرقمية (DEPI) بـ iLearn — ١٩٥ ساعة تدريب عملي على مشاريع، بنيت فيها واجهات بـ React واشتغلت على مشروع جماعي.",
-      p2: "ببني تطبيقات ويب متكاملة: React.js وNext.js وTypeScript في الواجهة، وNode.js وExpress.js وPostgreSQL وMongoDB وRESTful APIs في الباك اند. بيهمني الكود النضيف القابل للصيانة، والواجهة اللي تبان سهلة.",
-      p3: "مهارتي منصة خدمات محلية بتربط العملاء بالحرفيين في مصر، وبنيت فيها لوحة الأدمن وإدارة المستخدمين والشكاوى. وعندي كمان Movie Explorer وCaffeine Cove وTaskFlow.",
+      p2: "ببني تطبيقات ويب متكاملة: React.js، Next.js، TypeScript في الواجهة، وكمان Node.js، Express.js، PostgreSQL، MongoDB، RESTful APIs في الباك اند. بيهمني الكود النضيف القابل للصيانة، والواجهة اللي تبان سهلة.",
+      p3: "مهارتي منصة خدمات محلية بتربط العملاء بالحرفيين في مصر، وبنيت فيها لوحة الأدمن وإدارة المستخدمين والشكاوى. وعندي كمان Movie Explorer، Caffeine Cove، TaskFlow.",
       p4: "برّه الكود، خلّصت شهادات ProgrammingAdvices في Algorithms & Data Structures وأساسيات الويب، وبتطوّع في أسرة من أجل مصر بالجامعة.",
     },
     fly: {
@@ -237,15 +237,15 @@ export const I18N = {
       title: 'عقل المطوّر',
       bubbleTag: 'فلسفة المطوّر',
       summary:
-        'درست حاسبات وذكاء اصطناعي في جامعة دمياط، وأنا مطوّر Full-Stack: ببني واجهات أمامية بـ React.js وNext.js وTypeScript، ودرست الباك اند بـ Node.js وExpress.js وPostgreSQL وRESTful APIs، ومعايا ١٩٥ ساعة تدريب عملي على مشاريع من مبادرة رواد مصر الرقمية (DEPI) في iLearn.',
+        'درست حاسبات وذكاء اصطناعي في جامعة دمياط، وأنا مطوّر Full-Stack: ببني واجهات أمامية بـ React.js، Next.js، TypeScript، ودرست الباك اند بـ Node.js، Express.js، PostgreSQL، RESTful APIs، ومعايا ١٩٥ ساعة تدريب عملي على مشاريع من مبادرة رواد مصر الرقمية (DEPI) في iLearn.',
       philosophy:
         'ببني واجهات سريعة الاستجابة، وأربطها بخدمات باك اند مستقرة، وأكتب كود نضيف وسهل الصيانة. بنمذج البيانات، وأصمم الـ API، وبعدين أخلي الواجهة تبان سهلة.',
       keywords: [
         { word: 'فكّر', note: 'حل المشكلات وهياكل البيانات والخوارزميات' },
-        { word: 'ابنِ', note: 'HTML وCSS وJavaScript وTypeScript وReact وNext.js' },
-        { word: 'اربط', note: 'Node.js وExpress.js وRESTful APIs' },
-        { word: 'خزّن', note: 'PostgreSQL وMongoDB' },
-        { word: 'انشر', note: 'Git وGitHub وDocker ومواقع منشورة' },
+        { word: 'ابنِ', note: 'HTML، CSS، JavaScript، TypeScript، React، Next.js' },
+        { word: 'اربط', note: 'Node.js، Express.js، RESTful APIs' },
+        { word: 'خزّن', note: 'PostgreSQL، MongoDB' },
+        { word: 'انشر', note: 'Git، GitHub، Docker ومواقع منشورة' },
       ],
       diagramCaption: 'نظام المطوّر مرتبط بالتمرير · فكّر → ابنِ → اربط → خزّن → انشر',
     },
