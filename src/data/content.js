@@ -32,6 +32,18 @@ export const JOURNEY = [
     ach: { en: 'DEPI Graduate · 195 Hours' },
   },
   {
+    dates: { en: '2026' },
+    pos: { en: 'Back-End Development' },
+    comp: { en: 'Node.js · Express.js · RESTful APIs' },
+    bullets: {
+      en: [
+        'Back-end work in Node.js and Express.js: building RESTful APIs and connecting them to PostgreSQL and MongoDB data layers.',
+        'Applied on Maharty, where the administration and moderation area I built runs on Node.js, Express.js and MongoDB.',
+      ],
+    },
+    ach: { en: 'Node.js · Express.js · PostgreSQL · MongoDB' },
+  },
+  {
     dates: { en: 'SINCE 2025' },
     pos: { en: 'Volunteer' },
     comp: { en: 'Min Agl Masr Family · Damietta University' },
@@ -57,7 +69,7 @@ export const JOURNEY = [
 export const PROJECTS = [
   {
     code: 'P-01',
-    img: 'assets/images/project-maharty.svg',
+    img: 'assets/images/project-maharty.png',
     title: { en: 'Maharty — Local Services Platform' },
     sub: { en: 'Graduation Project · Admin & Moderation' },
     desc: { en: 'A local services platform connecting customers with professionals in Egypt. I developed the administration and moderation area — admin main page, user management and dispute handling — with React.js, Node.js, Express.js and MongoDB.' },
@@ -99,30 +111,10 @@ export const PROJECTS = [
     code: 'P-05',
     img: 'assets/images/project-portfolio.png',
     title: { en: 'Portfolio — Personal Website' },
-    sub: { en: 'This Site' },
+    sub: { en: 'Earlier Portfolio' },
     desc: { en: 'A personal portfolio website presenting my projects and technical skills in a responsive, modern layout that works across devices.' },
     tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive'],
     href: 'https://shetaya07-maker.github.io/Portfolio/',
-    btn: { en: 'View Live Site ↗' },
-  },
-  {
-    code: 'P-06',
-    img: 'assets/images/project-furniture.png',
-    title: { en: 'Royal Furniture' },
-    sub: { en: 'Furniture Website' },
-    desc: { en: 'A fully responsive furniture e-commerce website built with HTML5 and CSS3, spanning 5+ sections, with mobile-first design tested across 3 breakpoints.' },
-    tech: ['HTML5', 'CSS3', 'Mobile-First', 'Responsive'],
-    href: 'https://shetaya07-maker.github.io/Royal_Furniture/',
-    btn: { en: 'View Live Site ↗' },
-  },
-  {
-    code: 'P-07',
-    img: 'assets/images/project-gathering.png',
-    title: { en: 'The Gathering Table' },
-    sub: { en: 'Restaurant Website' },
-    desc: { en: 'A 4-section restaurant website with menu display, a login interface and responsive product cards built from 10+ reusable components.' },
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive'],
-    href: 'https://shetaya07-maker.github.io/The-Gathering-Table/',
     btn: { en: 'View Live Site ↗' },
   },
 ];
@@ -130,9 +122,9 @@ export const PROJECTS = [
 export const KPIS = [
   { value: 195, suffix: '', pct: 90, label: { en: 'Training Hours' }, desc: { en: 'Hybrid, project-based Front-End training at DEPI (iLearn) in React, TypeScript, Node.js + Express, Docker and unit testing.' } },
   { value: 15, suffix: '+', pct: 80, label: { en: 'Technologies' }, desc: { en: 'React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, MongoDB and more.' } },
-  { value: 7, suffix: '', pct: 100, label: { en: 'Projects' }, desc: { en: 'Full-stack and front-end projects, from Maharty to Caffeine Cove.' } },
+  { value: 5, suffix: '', pct: 100, label: { en: 'Projects' }, desc: { en: 'Maharty, Movie Explorer, Caffeine Cove, TaskFlow and my portfolio.' } },
   { value: 9, suffix: '', pct: 70, label: { en: 'Certification Levels' }, desc: { en: 'Five algorithms and data-structures levels plus four web and tools courses, ProgrammingAdvices 2026.' } },
-  { value: 7, suffix: '', pct: 100, label: { en: 'Live Websites' }, desc: { en: 'Every project deployed and running on the web.' } },
+  { value: 5, suffix: '', pct: 100, label: { en: 'Live Websites' }, desc: { en: 'Every one of them deployed and running on the web.' } },
 ];
 
 export const CREDENTIALS = [
