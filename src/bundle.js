@@ -612,7 +612,7 @@
       sub: { en: "This Site" },
       desc: { en: "A personal portfolio website presenting my projects and technical skills in a responsive, modern layout that works across devices." },
       tech: ["HTML5", "CSS3", "JavaScript", "Responsive"],
-      href: "https://shetaya07-maker.github.io/portfolio-/",
+      href: "https://shetaya07-maker.github.io/Portfolio/",
       btn: { en: "View Live Site \u2197" }
     },
     {
